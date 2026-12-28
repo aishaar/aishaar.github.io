@@ -1,1076 +1,280 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Aisha Abdur Rahim — Software Engineer</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aisha Abdur Rahim | Software Engineer</title>
 
-    <!-- ── SEO ── -->
-    <meta name="description" content="Full-Stack & Mobile Software Engineer · Master's in CS at Northeastern (4.0 GPA). Shipped products like PronunciAid, plus AI & HCI research.">
-    <meta name="author" content="Aisha Abdur Rahim">
-    <meta name="theme-color" content="#ffffff">
-    <link rel="canonical" href="https://aishaar.github.io/">
+  <!-- SEO -->
+  <meta name="description" content="Generalist software engineer: curious, always building, quick to learn. M.S. in Computer Science at Northeastern (4.0 GPA), published researcher, creator of PronunciAid (2,000+ installs).">
+  <meta name="author" content="Aisha Abdur Rahim">
+  <meta name="theme-color" content="#16241d">
+  <link rel="canonical" href="https://aishaar.github.io/">
 
-    <!-- ── Open Graph (LinkedIn, iMessage, Slack, email previews) ── -->
-    <meta property="og:type" content="website">
-    <meta property="og:site_name" content="Aisha Abdur Rahim">
-    <meta property="og:title" content="Aisha Abdur Rahim — Software Engineer">
-    <meta property="og:description" content="Full-Stack & Mobile Software Engineer · Master's in CS at Northeastern (4.0 GPA). Shipped products like PronunciAid, plus AI & HCI research.">
-    <meta property="og:url" content="https://aishaar.github.io/">
-    <meta property="og:image" content="https://aishaar.github.io/Images/profile-me.jpg">
-    <meta property="og:image:alt" content="Aisha Abdur Rahim">
+  <!-- Open Graph and Twitter previews -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Aisha Abdur Rahim">
+  <meta property="og:title" content="Aisha Abdur Rahim | Software Engineer">
+  <meta property="og:description" content="Curious and always building. Generalist engineer across mobile, web and AI. Published at IEEE and PETRA 2026.">
+  <meta property="og:url" content="https://aishaar.github.io/">
+  <meta property="og:image" content="https://aishaar.github.io/Images/profile-me.jpg">
+  <meta property="og:image:alt" content="Aisha Abdur Rahim">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Aisha Abdur Rahim | Software Engineer">
+  <meta name="twitter:description" content="Curious and always building. Generalist engineer across mobile, web and AI. Published at IEEE and PETRA 2026.">
+  <meta name="twitter:image" content="https://aishaar.github.io/Images/profile-me.jpg">
 
-    <!-- ── Twitter / X card ── -->
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Aisha Abdur Rahim — Software Engineer">
-    <meta name="twitter:description" content="Full-Stack & Mobile Software Engineer · Master's in CS at Northeastern (4.0 GPA). Shipped products like PronunciAid, plus AI & HCI research.">
-    <meta name="twitter:image" content="https://aishaar.github.io/Images/profile-me.jpg">
-
-    <link rel="icon" type="image/jpeg" href="Images/profile-me.jpg">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-    <link href="style.css" rel="stylesheet" type="text/css">
+  <link rel="icon" type="image/jpeg" href="Images/profile-me.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=IBM+Plex+Mono:wght@400;700&family=Lora:ital,wght@0,500;0,600;1,500&family=Space+Grotesk:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <a class="skip-link" href="#projects">Skip to projects</a>
 
-    <header>
-        <nav>
-            <div class="nav-logo">AAR</div>
-            <ul class="nav-links">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#experience">Experience</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-            <div class="nav-right">
-                <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
-                    <i class="fa-solid fa-moon" id="themeIcon"></i>
-                </button>
-                <div class="nav-hamburger" id="hamburger">
-                    <i class="fa-solid fa-bars"></i>
-                </div>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="#top" aria-label="Aisha Abdur Rahim, back to top">AAR</a>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="nav">Menu</button>
+      <nav class="nav" id="nav" aria-label="Main">
+        <a href="#projects">Projects</a>
+        <a href="#research">Research</a>
+        <a href="#experience">Experience</a>
+        <a href="#community">Community</a>
+        <a href="#skills">Skills</a>
+        <a href="#beyond">Beyond the code</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= HERO + STATS (one screen) ================= -->
+    <section class="screen" id="top">
+      <div class="wrap">
+        <div class="hero">
+          <div class="hero__text">
+            <span class="sticker">OPEN TO FULL-TIME ROLES</span>
+            <h1>
+              <span class="hero__role">Hi, I am AIsha :)</span>
+              <span class="hero__traits">Curious by default, always building, quick to learn whatever the problem needs.</span>
+            </h1>
+            <p class="hero__lede">If you want AI in your org, look no further. I ship products people use, publish research on learning with AI, and love bringing people together around technology.</p>
+            <div class="hero__actions">
+              <a class="btn btn--gold" href="#projects">See my work</a>
+              <a class="btn" href="mailto:aishaar283@gmail.com?subject=Resume%20request&body=Hi%20Aisha%2C%0A%0AI%27d%20like%20to%20request%20your%20resume.%0A%0ARole%3A%0ACompany%3A%0A">Request my resume</a>
             </div>
-        </nav>
-        <div class="nav-mobile" id="mobileMenu">
-            <ul>
-                <li><a href="#home" onclick="closeMobile()">Home</a></li>
-                <li><a href="#skills" onclick="closeMobile()">Skills</a></li>
-                <li><a href="#projects" onclick="closeMobile()">Projects</a></li>
-                <li><a href="#experience" onclick="closeMobile()">Experience</a></li>
-                <li><a href="#contact" onclick="closeMobile()">Contact</a></li>
-            </ul>
+          </div>
+          <div class="profile-card">
+            <!-- Add your photo as Images/aisha-photo.jpg. Until it exists, the illustrated avatar shows. -->
+            <img class="profile-card__photo" src="Images/aisha-photo.png" onerror="this.onerror=null;this.src='Images/profile-me.jpg'" alt="Portrait of Aisha Abdur Rahim">
+            <div class="profile-card__name">Aisha Abdur Rahim</div>
+            <div class="profile-card__meta"><b>Class:</b> Software Engineer (Full-Stack, AI)</div>
+            <div class="profile-card__meta"><b>Level:</b> M.S., 4.0 GPA</div>
+            <div class="profile-card__meta"><b>Location:</b> San Francisco Bay Area, California</div>
+          </div>
         </div>
-    </header>
 
-    <main>
+        <div class="stats" aria-label="Highlights">
+          <div class="stat"><div class="stat__label">SHIPPING</div><div class="stat__value">2K+</div><div class="stat__note">installs of PronunciAid</div></div>
+          <div class="stat"><div class="stat__label">RESEARCH</div><div class="stat__value">3</div><div class="stat__note">papers published, IEEE, Springer and ICMECE</div></div>
+          <div class="stat"><div class="stat__label">TEACHING</div><div class="stat__value">50</div><div class="stat__note">students as Algorithms TA, plus LeetCode mentoring</div></div>
+          <div class="stat"><div class="stat__label">HACKING</div><div class="stat__value">Top 10</div><div class="stat__note">at the AI Valley Dogathon</div></div>
+          <div class="stat"><div class="stat__label">BUG SLAYING</div><div class="stat__value">-25%</div><div class="stat__note">crashes at SkyIT</div></div>
+          <div class="stat"><div class="stat__label">COMMUNITY</div><div class="stat__value">440+</div><div class="stat__note">attendees at 5 campus events</div></div>
+        </div>
+      </div>
+    </section>
 
-        <!-- ═══════════════════════════════ HOME ═══════════════════════════════ -->
-        <section id="home">
-            <div class="hero-container">
-                <div class="hero-text">
-                    <p class="hero-eyebrow">✦ Open to full-time roles</p>
-                    <h1 class="hero-heading">
-                        Hi, I am <span class="name-highlight">AI</span>sha<span class="wave-emoji"> 👋🏻</span>
-                    </h1>
-                    <p class="hero-wordplay"><em>yes, the AI in my name is very much intentional</em> ✨</p>
-                    <p class="hero-bio">
-                        Full-Stack & Mobile Engineer · Master's CS @ Northeastern (4.0 GPA).<br>
-                        I wholeheartedly believe the best technology is built with genuine curiosity and care for the people who use it — so I love building things that actually
-                        <span class="text-accent">mean something</span>.
-                    </p>
-                    <div class="hero-ctas">
-                        <a href="#projects" class="btn-primary">See My Work</a>
-                        <a href="Resume/Aisha-Abdur-Rahim-Resume.pdf" target="_blank" rel="noopener" class="btn-secondary">View Resume</a>
-                        <a href="mailto:aishaar283@gmail.com" class="btn-secondary">Get in Touch</a>
-                    </div>
-                </div>
-                <div class="hero-image">
-                    <div class="hero-image-wrapper">
-                        <img src="Images/Code.gif" alt="Coding" id="code-img">
-                    </div>
-                </div>
+    <!-- ================= PROJECTS ================= -->
+    <section class="screen section" id="projects">
+      <div class="wrap">
+        <p class="kicker">THE SHELF</p>
+        <h2>Hover a book. See what I built.</h2>
+        <div class="shelf">
+          <div class="shelf__books-wrap">
+            <div class="shelf__books" id="spines" role="group" aria-label="Projects"></div>
+            <div class="shelf__plank"></div>
+            <div class="shelf__base"></div>
+          </div>
+
+          <!-- Default content is AEGIS; script.js swaps it on hover, focus or tap -->
+          <article class="book-card" id="bookCard" aria-live="polite">
+            <div class="book-card__tag" id="bcTag">MULTI-AGENT RESEARCH SYSTEM, IEEE AIBTHINGS 2026</div>
+            <h3 id="bcTitle">AEGIS</h3>
+            <div class="book-card__label">PROBLEM</div>
+            <div class="book-card__text" id="bcProblem">Students lean on AI answers and stop doing the reasoning themselves.</div>
+            <div class="book-card__label">WHAT I BUILT</div>
+            <div class="book-card__text" id="bcBuilt">A Python and FastAPI backend with LangGraph and the OpenAI API: five components over one shared session state, routing on engagement instead of turn counts.</div>
+            <div class="book-card__label">RESULT</div>
+            <div class="book-card__text" id="bcResult">First author at IEEE AIBThings 2026. The system separated three simulated learner profiles on every metric.</div>
+            <div class="chips" id="bcStack"></div>
+            <div class="book-card__links">
+              <a class="btn btn--dark" id="bcLink1" href="https://ieeexplore.ieee.org/document/11771352" target="_blank" rel="noopener">Read the paper</a>
+              <a class="btn btn--dark" id="bcLink2" href="aegis.html">Case study</a>
             </div>
-            <div class="scroll-indicator">
-                <span>scroll to explore</span>
-                <i class="fa-solid fa-chevron-down"></i>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= RESEARCH ================= -->
+    <section class="screen research" id="research">
+      <div class="wrap">
+        <p class="kicker">RESEARCH</p>
+        <h2>When AI helps too much.</h2>
+        <p class="pullquote">"UI friction creates space for thought, but cannot support the thought itself."</p>
+        <p class="pullquote-source">From the AEGIS findings</p>
+        <div class="papers">
+          <div class="paper">
+            <div class="paper__venue">IEEE AIBTHINGS 2026, FIRST AUTHOR</div>
+            <h3>AEGIS: Adaptive Multi-Agent Scaffolding to Mitigate Over-Reliance in Human-AI Learning</h3>
+            <p>A multi-agent system that detects passive acceptance of AI answers and steps in with scaffolded questions.</p>
+            <div class="paper__links">
+              <a class="btn btn--dark" href="https://ieeexplore.ieee.org/document/11771352" target="_blank" rel="noopener">Read on IEEE Xplore</a>
+              <a class="btn btn--outline-dark" href="aegis.html">Case study</a>
             </div>
-        </section>
-
-        <!-- ═══════════════════════════════ SKILLS ═══════════════════════════════ -->
-        <section id="skills">
-            <div class="section-header">
-                <h2 class="section-heading">Tech Stack</h2>
-                <p class="section-subheading">My toolkit: always growing, never done 🛠️</p>
+          </div>
+          <div class="paper">
+            <div class="paper__venue">PETRA 2026, FIRST AUTHOR</div>
+            <h3>AI-Generated Meta-Feedback in Student Learning and Collaboration</h3>
+            <p>An IRB-approved study with 38 students on AI feedback that guides how to think through algorithm problems.</p>
+            <div class="paper__links">
+              <a class="btn btn--dark" href="https://link.springer.com/chapter/10.1007/978-3-032-38039-5_34" target="_blank" rel="noopener">Read on Springer</a>
             </div>
-
-            <div class="skills-box">
-                <!-- Filter tabs -->
-                <div class="skills-filters">
-                    <button class="filter-btn active" data-filter="all">All</button>
-                    <button class="filter-btn" data-filter="languages">Languages</button>
-                    <button class="filter-btn" data-filter="fullstack">Full Stack</button>
-                    <button class="filter-btn" data-filter="mobiledesign">Mobile & Design</button>
-                    <button class="filter-btn" data-filter="tools">Tools & Cloud</button>
-                    <button class="filter-btn" data-filter="ai">AI & APIs</button>
-                    <button class="filter-btn filter-btn-learning" data-filter="learning">🌱 Currently Learning</button>
-                </div>
-
-                <!-- Skills grid -->
-                <div class="skills-items-grid">
-                    <!-- Languages -->
-                    <div class="tech-item" data-cat="languages"><img src="Images/python.svg" class="tech-icon"><span class="tech-label">Python</span></div>
-                    <div class="tech-item" data-cat="languages mobiledesign"><img src="Images/java2.svg" class="tech-icon"><span class="tech-label">Java</span></div>
-                    <div class="tech-item" data-cat="languages fullstack"><img src="Images/jss.svg" class="tech-icon"><span class="tech-label">JavaScript (ES6+)</span></div>
-                    <div class="tech-item" data-cat="languages mobiledesign"><img src="Images/kotlin.svg" class="tech-icon"><span class="tech-label">Kotlin</span></div>
-                    <div class="tech-item" data-cat="languages fullstack"><img src="Images/typescript.svg" class="tech-icon"><span class="tech-label">TypeScript</span></div>
-                    <div class="tech-item" data-cat="languages fullstack"><img src="Images/sql.svg" class="tech-icon"><span class="tech-label">SQL</span></div>
-                    <div class="tech-item" data-cat="languages fullstack"><img src="Images/html5.svg" class="tech-icon"><span class="tech-label">HTML5</span></div>
-                    <div class="tech-item" data-cat="languages fullstack"><img src="Images/css.svg" class="tech-icon"><span class="tech-label">CSS3</span></div>
-                    <!-- Full Stack -->
-                    <div class="tech-item" data-cat="fullstack"><img src="Images/react.svg" class="tech-icon"><span class="tech-label">React.js</span></div>
-                    <div class="tech-item" data-cat="fullstack"><img src="Images/vue.svg" class="tech-icon"><span class="tech-label">Vue.js</span></div>
-                    <div class="tech-item" data-cat="fullstack"><img src="Images/tailwindcss.svg" class="tech-icon"><span class="tech-label">Tailwind CSS</span></div>
-                    <div class="tech-item" data-cat="fullstack"><img src="Images/bootstrap.svg" class="tech-icon"><span class="tech-label">Bootstrap</span></div>
-                    <div class="tech-item" data-cat="fullstack"><img src="Images/nextjs.svg" class="tech-icon"><span class="tech-label">Next.js</span></div>
-                    <div class="tech-item" data-cat="fullstack"><img src="Images/node.svg" class="tech-icon"><span class="tech-label">Node.js</span></div>
-                    <div class="tech-item" data-cat="fullstack"><img src="Images/express.svg" class="tech-icon"><span class="tech-label">Express</span></div>
-                    <div class="tech-item" data-cat="fullstack"><img src="Images/flask.svg" class="tech-icon"><span class="tech-label">Flask</span></div>
-                    <div class="tech-item" data-cat="fullstack"><img src="Images/fastapi.svg" class="tech-icon"><span class="tech-label">FastAPI</span></div>
-                    <div class="tech-item" data-cat="fullstack"><img src="Images/django.svg" class="tech-icon"><span class="tech-label">Django</span></div>
-                    <div class="tech-item" data-cat="fullstack languages"><img src="Images/php.svg" class="tech-icon"><span class="tech-label">PHP</span></div>
-                    <div class="tech-item" data-cat="fullstack"><img src="Images/ejs.svg" class="tech-icon"><span class="tech-label">EJS</span></div>
-                    <div class="tech-item" data-cat="fullstack"><img src="Images/bs.png" class="tech-icon"><span class="tech-label">BeautifulSoup</span></div>
-                    <div class="tech-item" data-cat="fullstack tools"><img src="Images/sql3.png" class="tech-icon"><span class="tech-label">SQLite</span></div>
-                    <div class="tech-item" data-cat="fullstack tools"><img src="Images/postgresql.svg" class="tech-icon"><span class="tech-label">PostgreSQL</span></div>
-                    <!-- Mobile & Design -->
-                    <div class="tech-item" data-cat="mobiledesign"><img src="Images/android-studio.svg" class="tech-icon"><span class="tech-label">Android Studio</span></div>
-                    <div class="tech-item" data-cat="mobiledesign"><img src="Images/figma.svg" class="tech-icon"><span class="tech-label">Figma</span></div>
-                    <div class="tech-item" data-cat="mobiledesign"><img src="Images/xd.svg" class="tech-icon"><span class="tech-label">Adobe XD</span></div>
-                    <div class="tech-item" data-cat="mobiledesign"><img src="Images/canva.svg" class="tech-icon"><span class="tech-label">Canva</span></div>
-                    <div class="tech-item" data-cat="mobiledesign"><img src="Images/miro.png" class="tech-icon"><span class="tech-label">Miro</span></div>
-                    <div class="tech-item" data-cat="mobiledesign"><img src="Images/bm.png" class="tech-icon"><span class="tech-label">Balsamiq</span></div>
-                    <!-- Tools & Cloud -->
-                    <div class="tech-item" data-cat="tools"><img src="Images/git.svg" class="tech-icon"><span class="tech-label">Git</span></div>
-                    <div class="tech-item" data-cat="tools"><img src="Images/github.svg" class="tech-icon"><span class="tech-label">GitHub</span></div>
-                    <div class="tech-item" data-cat="tools"><img src="Images/googlecloud.svg" class="tech-icon"><span class="tech-label">Google Cloud</span></div>
-                    <div class="tech-item" data-cat="tools"><img src="Images/aws.svg" class="tech-icon"><span class="tech-label">AWS</span></div>
-                    <div class="tech-item" data-cat="tools"><img src="Images/firebase.svg" class="tech-icon"><span class="tech-label">Firebase</span></div>
-                    <div class="tech-item" data-cat="tools fullstack"><img src="Images/mongo.svg" class="tech-icon"><span class="tech-label">MongoDB</span></div>
-                    <div class="tech-item" data-cat="tools"><img src="Images/docker.svg" class="tech-icon"><span class="tech-label">Docker</span></div>
-                    <div class="tech-item" data-cat="tools"><img src="Images/githubactions.svg" class="tech-icon"><span class="tech-label">CI/CD (GitHub Actions)</span></div>
-                    <div class="tech-item" data-cat="tools"><img src="Images/postman.svg" class="tech-icon"><span class="tech-label">Postman</span></div>
-                    <div class="tech-item" data-cat="tools"><img src="Images/arduino.svg" class="tech-icon"><span class="tech-label">Arduino</span></div>
-                    <!-- Currently Learning -->
-                    <div class="tech-item" data-cat="tools learning"><img src="Images/kubernetes.svg" class="tech-icon"><span class="tech-label">Kubernetes</span></div>
-                    <!-- AI & APIs -->
-                    <div class="tech-item" data-cat="ai"><img src="Images/claudecode.svg" class="tech-icon"><span class="tech-label">Claude Code</span></div>
-                    <div class="tech-item" data-cat="ai"><img src="Images/openai.svg" class="tech-icon"><span class="tech-label">OpenAI</span></div>
-                    <div class="tech-item" data-cat="ai"><img src="Images/codex.svg" class="tech-icon"><span class="tech-label">Codex</span></div>
-                    <div class="tech-item" data-cat="ai"><img src="Images/cursor.svg" class="tech-icon"><span class="tech-label">Cursor</span></div>
-                    <div class="tech-item" data-cat="ai"><img src="Images/gemini.svg" class="tech-icon"><span class="tech-label">Gemini AI</span></div>
-                </div>
-            </div>
-        </section>
-
-        <!-- ═══════════════════════════════ PROJECTS ═══════════════════════════════ -->
-        <section id="projects">
-            <div class="section-header">
-                <h2 class="section-heading">Things I've Built</h2>
-                <p class="section-subheading">A collection of projects that kept me up past midnight 🌙</p>
-            </div>
-
-            <div class="slider-container">
-                <button class="slider-btn slider-prev" id="prevBtn" aria-label="Previous project">
-                    <i class="fa-solid fa-chevron-left"></i>
-                </button>
-
-                <div class="slider-viewport">
-                    <div class="slider-track" id="sliderTrack">
-
-                        <!-- Card 1: PronunciAid -->
-                        <div class="project-card">
-                            <div class="project-card-inner">
-                                <div class="project-img-wrapper">
-                                    <img src="Images/Pro-logo.png" alt="PronunciAid" class="project-img">
-                                    <div class="project-overlay">
-                                        <div class="project-links">
-                                            <a href="https://chromewebstore.google.com/detail/pronunciaid/ocmjnakkkgfkdnnlpkpcdonkdaglgdcg" class="project-link" title="Chrome Web Store">
-                                                <i class="fa-brands fa-chrome"></i>
-                                            </a>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="project-content">
-                                    <div class="project-number">01</div>
-                                    <h3 class="project-name">PronunciAid 🔊</h3>
-                                    <p class="project-desc">
-                                        A Chrome extension for one-click pronunciation lookups currently live on the Chrome Web Store.
-                                        Integrated YouGlish search automation to cut lookup time from 15+ seconds to under 2,
-                                        using content scripts and context menu APIs for seamless in-page interaction.
-                                        Shipped with a 5-star rating for interface and workflow efficiency.
-                                    </p>
-                                    <div class="project-tech">
-                                        <div class="tech-item"><img src="Images/jss.svg" class="tech-icon"><span class="tech-label">JavaScript</span></div>
-                                        <div class="tech-item"><img src="Images/html5.svg" class="tech-icon"><span class="tech-label">HTML5</span></div>
-                                        <div class="tech-item"><img src="Images/css.svg" class="tech-icon"><span class="tech-label">CSS3</span></div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- Card 2: MyReccBox -->
-                        <div class="project-card">
-                            <div class="project-card-inner">
-                                <div class="project-img-wrapper">
-                                    <img src="Images/recc-box-logo.png" alt="MyReccBox" class="project-img">
-                                    <div class="project-overlay">
-                                        <div class="project-links">
-                                            <a href="https://my-recc-box.vercel.app/" target="_blank" rel="noopener" class="project-link" title="View Live Site">
-                                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                                            </a>
-                                            <a href="https://github.com/aishaar/MyReccBox" target="_blank" rel="noopener" class="project-link" title="View Source Code">
-                                                <i class="fa-brands fa-github"></i>
-                                            </a>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="project-content">
-                                    <div class="project-number">02</div>
-                                    <h3 class="project-name">MyReccBox 🎁</h3>
-                                    <p class="project-desc">
-                                        A web app that turns scattered friend recommendations — books, shows, restaurants,
-                                        anything — into one organized, searchable place. So the great rec you got over text
-                                        three months ago never gets lost again.
-                                    </p>
-                                    <div class="project-tech">
-                                        <div class="tech-item"><img src="Images/nextjs.svg" class="tech-icon"><span class="tech-label">Next.js</span></div>
-                                        <div class="tech-item"><img src="Images/typescript.svg" class="tech-icon"><span class="tech-label">TypeScript</span></div>
-                                        <div class="tech-item"><img src="Images/postgresql.svg" class="tech-icon"><span class="tech-label">PostgreSQL</span></div>
-                                        <div class="tech-item"><i class="fa-solid fa-bolt tech-icon-fa"></i><span class="tech-label">Supabase</span></div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- Card 3: AEGIS -->
-                        <div class="project-card">
-                            <div class="project-card-inner">
-                                <div class="project-img-wrapper">
-                                    <img src="Images/aegis-logo.png" alt="AEGIS" class="project-img">
-                                    <div class="project-overlay">
-                                        <div class="project-links">
-                                            <a href="https://github.com/aishaar/AEGIS" target="_blank" rel="noopener" class="project-link" title="View Source Code">
-                                                <i class="fa-brands fa-github"></i>
-                                            </a>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="project-content">
-                                    <div class="project-number">03</div>
-                                    <h3 class="project-name">AEGIS 🤖</h3>
-                                    <p class="project-desc">
-                                        A 5-agent AI framework built for my HCI research, coordinating autonomous agents
-                                        through shared state, a deterministic orchestrator that cut execution routing
-                                        exceptions by 15%, and a finite-state scaffolding layer for reproducible behavior.
-                                        A synthetic evaluation pipeline computes research metrics without IRB overhead,
-                                        accelerating the entire timeline.
-                                    </p>
-                                    <div class="project-tech">
-                                        <div class="tech-item"><img src="Images/python.svg" class="tech-icon"><span class="tech-label">Python</span></div>
-                                        <div class="tech-item"><img src="Images/openai.svg" class="tech-icon"><span class="tech-label">OpenAI API</span></div>
-                                        <div class="tech-item"><i class="fa-solid fa-diagram-project tech-icon-fa"></i><span class="tech-label">Multi-Agent Systems</span></div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- Card 3: BloomDaily -->
-                        <div class="project-card">
-                            <div class="project-card-inner">
-                                <div class="project-img-wrapper">
-                                    <img src="Images/bloom.png" alt="BloomDaily" class="project-img">
-                                    <div class="project-overlay">
-                                        <div class="project-links">
-                                            <a href="https://www.figma.com/proto/ILpRP3vbw5qKeNmCNiAjFu/Bloom-Daily?node-id=500-44&p=f&t=Z25UhVh62DDTI0mi-1&scaling=scale-down&content-scaling=fixed&page-id=426%3A25" target="_blank" rel="noopener" class="project-link" title="View Figma Prototype">
-                                                <i class="fa-brands fa-figma"></i>
-                                            </a>
-                                            <a href="https://www.linkedin.com/posts/yi-zoe-zhang-800765187_innovativedesign-applicationconcept-gamification-activity-7321603943749337089-oXjj?utm_source=share&utm_medium=member_desktop&rcm=ACoAACsvnc0BVy8uKGV3uG6F2t2IOCWqNNAvK38" target="_blank" rel="noopener" class="project-link" title="LinkedIn Post">
-                                                <i class="fa-brands fa-linkedin"></i>
-                                            </a>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="project-content">
-                                    <div class="project-number">04</div>
-                                    <h3 class="project-name">BloomDaily 🌱</h3>
-                                    <p class="project-desc">
-                                        A gamified medication adherence app where users grow a virtual plant by staying
-                                        consistent with their routine. Designed end-to-end research, wireframes, and
-                                        high-fidelity Figma prototype, which I did as part of a 5-person team. Won the Discovery
-                                        Award at the NU Silicon Valley Student Research &amp; Innovation Showcase, Spring 2025.
-                                    </p>
-                                    <div class="project-tech">
-                                        <div class="tech-item"><img src="Images/figma.svg" class="tech-icon"><span class="tech-label">Figma</span></div>
-                                        <div class="tech-item"><i class="fa-solid fa-magnifying-glass tech-icon-fa"></i><span class="tech-label">UX Research</span></div>
-                                        <div class="tech-item"><i class="fa-solid fa-pen-ruler tech-icon-fa"></i><span class="tech-label">Prototyping</span></div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- Card 5: Procast -->
-                        <div class="project-card">
-                            <div class="project-card-inner">
-                                <div class="project-img-wrapper">
-                                    <img src="Images/Procast.png" alt="Procast" class="project-img">
-                                    <div class="project-overlay">
-                                        <div class="project-links">
-                                            <a href="https://drive.google.com/file/d/1TDbjuFMooR0LdyR4FxPzT7XPwz3bXaEo/view" target="_blank" rel="noopener" class="project-link" title="Read Paper">
-                                                <i class="fa-solid fa-file-pdf"></i>
-                                            </a>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="project-content">
-                                    <div class="project-number">05</div>
-                                    <h3 class="project-name">Procast 📝</h3>
-                                    <p class="project-desc">
-                                        A science-backed procrastination companion that personalises your productivity journey.
-                                        Built user-specific dashboards, habit tracking, and motivational features using Node.js
-                                        and MongoDB, making the process of staying on task genuinely enjoyable rather than
-                                        another chore on your list. Backed by my published research on battling procrastination
-                                        with Agile methodology.
-                                    </p>
-                                    <div class="project-tech">
-                                        <div class="tech-item"><img src="Images/html5.svg" class="tech-icon"><span class="tech-label">HTML5</span></div>
-                                        <div class="tech-item"><img src="Images/css.svg" class="tech-icon"><span class="tech-label">CSS3</span></div>
-                                        <div class="tech-item"><img src="Images/jss.svg" class="tech-icon"><span class="tech-label">JavaScript</span></div>
-                                        <div class="tech-item"><img src="Images/node.svg" class="tech-icon"><span class="tech-label">Node.js</span></div>
-                                        <div class="tech-item"><img src="Images/ejs.svg" class="tech-icon"><span class="tech-label">EJS</span></div>
-                                        <div class="tech-item"><img src="Images/mongo.svg" class="tech-icon"><span class="tech-label">MongoDB</span></div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-                    </div>
-                </div>
-
-                <button class="slider-btn slider-next" id="nextBtn" aria-label="Next project">
-                    <i class="fa-solid fa-chevron-right"></i>
-                </button>
-            </div>
-
-            <div class="slider-dots" id="sliderDots">
-                <button class="dot active" data-index="0" aria-label="Project 1"></button>
-                <button class="dot" data-index="1" aria-label="Project 2"></button>
-                <button class="dot" data-index="2" aria-label="Project 3"></button>
-                <button class="dot" data-index="3" aria-label="Project 4"></button>
-                <button class="dot" data-index="4" aria-label="Project 5"></button>
-            </div>
-        </section>
-
-        <!-- ═══════════════════════════════ EXPERIENCE ═══════════════════════════════ -->
-        <section id="experience">
-            <div class="section-header">
-                <h2 class="section-heading">Experience</h2>
-                <p class="section-subheading">Where I've grown, built, and led 🌱</p>
-            </div>
-
-            <!-- ── Tab buttons ── -->
-            <div class="exp-tabs">
-                <button class="exp-tab-btn active" data-tab="work">💼 Work Experience</button>
-                <button class="exp-tab-btn" data-tab="leadership">🌟 Leadership</button>
-                <button class="exp-tab-btn" data-tab="publications">📄 Publications</button>
-                <button class="exp-tab-btn" data-tab="hackathons">🏆 Hackathons</button>
-                <button class="exp-tab-btn" data-tab="awards">🏅 Awards</button>
-            </div>
-
-            <!-- ══ WORK EXPERIENCE ══ -->
-            <div class="exp-panel active" data-panel="work">
-
-                <div class="acc-item" data-sort="202601" data-cat-label="Work">
-                    <button class="acc-header">
-                        <div class="acc-summary">
-                            <span class="acc-role">Research Assistant (Dr. Akram Bayat)</span>
-                            <span class="acc-org">Northeastern University</span>
-                        </div>
-                        <div class="acc-meta">
-                            <span class="acc-date">Jan 2026 - Apr 2026</span>
-                            <i class="fa-solid fa-chevron-down acc-icon"></i>
-                        </div>
-                    </button>
-                    <div class="acc-body">
-                        <p class="acc-location"><i class="fa-solid fa-location-dot"></i> San Jose, CA</p>
-                        <ul class="exp-bullets">
-                            <li>Architected a 5-agent AI framework (AEGIS) using Python and OpenAI API with shared state management, enabling autonomous multi-agent coordination for complex HCI research.</li>
-                            <li>Engineered a deterministic task Orchestrator and an interaction Scaffolding Finite State Machine, ensuring reproducible agent behavior across experiment runs.</li>
-                            <li>Built a synthetic evaluation pipeline across 15 scripts to compute 3 research metrics, eliminating IRB approval steps and accelerating the research timeline.</li>
-                        </ul>
-                        <div class="exp-tags">
-                            <span class="exp-tag">Python</span>
-                            <span class="exp-tag">OpenAI API</span>
-                            <span class="exp-tag">Multi-Agent Systems</span>
-                            <span class="exp-tag">AI Research</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="acc-item" data-sort="202509" data-cat-label="Work">
-                    <button class="acc-header">
-                        <div class="acc-summary">
-                            <span class="acc-role">Graduate Teaching Assistant (Algorithms) </span>
-                            <span class="acc-org">Northeastern University</span>
-                        </div>
-                        <div class="acc-meta">
-                            <span class="acc-date">Sep 2025 - Dec 2025</span>
-                            <i class="fa-solid fa-chevron-down acc-icon"></i>
-                        </div>
-                    </button>
-                    <div class="acc-body">
-                        <p class="acc-location"><i class="fa-solid fa-location-dot"></i> San Jose, CA</p>
-                        <ul class="exp-bullets">
-                            <li>Mentored 50+ graduate students in advanced algorithms, data structures, and runtime optimization, translating dense theory into practical problem-solving intuition.</li>
-                            <li>Led 10+ weekly mock technical interviews focused on time/space complexity analysis, helping students build the fluency needed to perform under real interview conditions.</li>
-                        </ul>
-                        <div class="exp-tags">
-                            <span class="exp-tag">Algorithms</span>
-                            <span class="exp-tag">Data Structures</span>
-                            <span class="exp-tag">Technical Mentorship</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="acc-item" data-sort="202506" data-cat-label="Work">
-                    <button class="acc-header">
-                        <div class="acc-summary">
-                            <span class="acc-role">Student Ambassador</span>
-                            <span class="acc-org">Northeastern University</span>
-                        </div>
-                        <div class="acc-meta">
-                            <span class="acc-date">Jun 2025 - Apr 2026</span>
-                            <i class="fa-solid fa-chevron-down acc-icon"></i>
-                        </div>
-                    </button>
-                    <div class="acc-body">
-                        <p class="acc-location"><i class="fa-solid fa-location-dot"></i> San Jose, CA</p>
-                        <ul class="exp-bullets">
-                            <li>Spearheaded 5 large-scale campus events serving 370+ international students, designing onboarding logistics that reduced friction and improved the transition experience.</li>
-                            <li>Partnered cross-functionally with 3+ university departments to coordinate campus-wide programming, building communication skills that mirror real engineering org dynamics.</li>
-                        </ul>
-                        <div class="exp-tags">
-                            <span class="exp-tag">Leadership</span>
-                            <span class="exp-tag">Event Coordination</span>
-                            <span class="exp-tag">Cross-functional Collaboration</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="acc-item" data-sort="202304" data-cat-label="Work">
-                    <button class="acc-header">
-                        <div class="acc-summary">
-                            <span class="acc-role">Software Engineer (Android) </span>
-                            <span class="acc-org">SkyIT Ltd. | Remote Internship</span>
-                        </div>
-                        <div class="acc-meta">
-                            <span class="acc-date">Apr 2023 - Sep 2023</span>
-                            <i class="fa-solid fa-chevron-down acc-icon"></i>
-                        </div>
-                    </button>
-                    <div class="acc-body">
-                        <p class="acc-location"><i class="fa-solid fa-location-dot"></i> Calgary, Canada | Remote</p>
-                        <ul class="exp-bullets">
-                            <li>Built and shipped Android features end-to-end in Kotlin, from translating design specs into technical architecture to managing the full Google Play Store release cycle.</li>
-                            <li>Owned the entire deployment pipeline including release build configuration, app signing, and version management on Google Play Console.</li>
-                            <li>Established a systematic testing protocol that reduced bug backlog and maintained app stability across every release cycle.</li>
-                        </ul>
-                        <div class="exp-tags">
-                            <span class="exp-tag">Kotlin</span>
-                            <span class="exp-tag">Android Studio</span>
-                            <span class="exp-tag">Google Play Console</span>
-                            <span class="exp-tag">Mobile Engineering</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="acc-item" data-sort="201909" data-cat-label="Work">
-                    <button class="acc-header">
-                        <div class="acc-summary">
-                            <span class="acc-role">Student Learning Assistant</span>
-                            <span class="acc-org">Middlesex University Dubai</span>
-                        </div>
-                        <div class="acc-meta">
-                            <span class="acc-date">Sep 2019 - Apr 2021</span>
-                            <i class="fa-solid fa-chevron-down acc-icon"></i>
-                        </div>
-                    </button>
-                    <div class="acc-body">
-                        <p class="acc-location"><i class="fa-solid fa-location-dot"></i> Dubai, UAE </p>
-                        <ul class="exp-bullets">
-                            <li>Handpicked by faculty for outstanding academic performance to lead learning support across technical modules for 20+ students.</li>
-                            <li>Facilitated weekly sessions and one-on-one mentorship, helping students build genuine understanding of programming fundamentals, not just passing grades.</li>
-                            <li>Developed leadership and communication skills by making complex concepts accessible under real-time pressure.</li>
-                        </ul>
-                        <div class="exp-tags">
-                            <span class="exp-tag">Leadership</span>
-                            <span class="exp-tag">Mentorship</span>
-                            <span class="exp-tag">Technical Teaching</span>
-                        </div>
-                    </div>
-                </div>
-
-            </div>
-
-            <!-- ══ LEADERSHIP ══ -->
-            <div class="exp-panel" data-panel="leadership">
-
-                <div class="acc-item" data-sort="202601" data-cat-label="Leadership">
-                    <button class="acc-header">
-                        <div class="acc-summary">
-                            <span class="acc-role">Co-Leader</span>
-                            <span class="acc-org">Innovation Consulting Group</span>
-                        </div>
-                        <div class="acc-meta">
-                            <span class="acc-date">Jan 2026 - May 2026 </span>
-                            <i class="fa-solid fa-chevron-down acc-icon"></i>
-                        </div>
-                    </button>
-                    <div class="acc-body">
-                        <p class="acc-location"><i class="fa-solid fa-location-dot"></i> Northeastern University Silicon Valley </p>
-                        <ul class="exp-bullets">
-                            <li>Co-organized a 100+ person in-person AI hackathon on campus, wearing three hats simultaneously as event organizer, teaching assistant, and participant.</li>
-                            <li>Managed cross-functional logistics across teams, coached participants through technical challenges in real time, and competed alongside them, demonstrating both leadership depth and hands-on ability.</li>
-                            <li>Built fluency in running high-stakes, multi-role events where you have to coordinate people, communicate clearly under pressure, and deliver results.</li>
-                        </ul>
-                        <div class="exp-tags">
-                            <span class="exp-tag">Event Organizing</span>
-                            <span class="exp-tag">AI Hackathon</span>
-                            <span class="exp-tag">Cross-functional Leadership</span>
-                            <span class="exp-tag">Public Speaking</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="acc-item" data-sort="202509" data-cat-label="Leadership">
-                    <button class="acc-header">
-                        <div class="acc-summary">
-                            <span class="acc-role">Co-Leader</span>
-                            <span class="acc-org">NU Algorithmic Interactive Gaming Club</span>
-                        </div>
-                        <div class="acc-meta">
-                            <span class="acc-date">Sep 2025 - May 2026 </span>
-                            <i class="fa-solid fa-chevron-down acc-icon"></i>
-                        </div>
-                    </button>
-                    <div class="acc-body">
-                        <p class="acc-location"><i class="fa-solid fa-location-dot"></i>Northeastern University Silicon Valley | Selected by Faculty</p>
-                        <ul class="exp-bullets">
-                            <li>Handpicked by a professor to co-lead the club, whose mission is making algorithms tangible and fun by turning them into interactive games.</li>
-                            <li>Led and hosted a vibe coding workshop teaching members how to vibe code any algorithm into a playable game using Claude Code, making abstract CS concepts genuinely engaging.</li>
-                            <li>Redesigned and upgraded the club website to better reflect its identity and attract new members.</li>
-                        </ul>
-                        <div class="exp-tags">
-                            <span class="exp-tag">Algorithms</span>
-                            <span class="exp-tag">Claude Code</span>
-                            <span class="exp-tag">Workshop Facilitation</span>
-                            <span class="exp-tag">Web Development</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="acc-item" data-sort="202501" data-cat-label="Leadership">
-                    <button class="acc-header">
-                        <div class="acc-summary">
-                            <span class="acc-role">Founder &amp; President</span>
-                            <span class="acc-org">Huskies Beyond Borders</span>
-                        </div>
-                        <div class="acc-meta">
-                            <span class="acc-date">Jan 2025 - May 2026 </span>
-                            <i class="fa-solid fa-chevron-down acc-icon"></i>
-                        </div>
-                    </button>
-                    <div class="acc-body">
-                        <p class="acc-location"><i class="fa-solid fa-location-dot"></i> Northeastern University Silicon Valley </p>
-                        <ul class="exp-bullets">
-                            <li>Founded a campus organization dedicated to celebrating cultural belonging, built on the belief that culture and community should be genuinely fun, not performative.</li>
-                            <li>Co-produced a professional networking game for Black History Month, blending cultural celebration with career development in a format students actually wanted to attend.</li>
-                            <li>Organized a campus-wide Easter scavenger hunt, bringing students together across backgrounds through shared play and spontaneous connection.</li>
-                        </ul>
-                        <div class="exp-tags">
-                            <span class="exp-tag">Founding</span>
-                            <span class="exp-tag">Community Building</span>
-                            <span class="exp-tag">Cultural Programming</span>
-                            <span class="exp-tag">Event Production</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- 🎙 Speaking & Media -->
-                <div class="acc-item" data-sort="202500">
-                    <button class="acc-header">
-                        <div class="acc-summary">
-                            <span class="acc-role">Student Journalist</span>
-                            <span class="acc-org acc-org--speaking">🎙 TechCrunch Disrupt 2025</span>
-                        </div>
-                        <div class="acc-meta">
-                            <span class="acc-date">2025</span>
-                            <i class="fa-solid fa-chevron-down acc-icon"></i>
-                        </div>
-                    </button>
-                    <div class="acc-body">
-                        <p class="acc-location"><i class="fa-solid fa-location-dot"></i> Moscone Center, San Francisco, CA · 3-day conference</p>
-                        <ul class="exp-bullets">
-                            <li>Attended TechCrunch Disrupt as a student journalist alongside a fellow ambassador, spent three days on the floor interviewing AI startups, understanding what they were building and why.</li>
-                            <li>Synthesized conversations across multiple companies into a co-written article capturing the themes, insights, and energy of where AI is actually headed, from the people building it.</li>
-                        </ul>
-                        <div class="pub-links" style="margin-top: 0.5rem;">
-                            <a href="https://siliconvalley.northeastern.edu/techcrunch-disrupt-2025-aisha-abdur-rahim-shares-her-experience/" target="_blank" rel="noopener" class="pub-link"><i class="fa-solid fa-file-lines"></i> Read Article</a>
-                        </div>
-                        <div class="exp-tags" style="margin-top: 0.75rem;">
-                            <span class="exp-tag">Student Journalism</span>
-                            <span class="exp-tag">AI Startups</span>
-                            <span class="exp-tag">Technical Writing</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="acc-item" data-sort="202600">
-                    <button class="acc-header">
-                        <div class="acc-summary">
-                            <span class="acc-role">Panelist — Student Involvement</span>
-                            <span class="acc-org acc-org--speaking">🎙 Northeastern University Silicon Valley</span>
-                        </div>
-                        <div class="acc-meta">
-                            <span class="acc-date">2026</span>
-                            <i class="fa-solid fa-chevron-down acc-icon"></i>
-                        </div>
-                    </button>
-                    <div class="acc-body">
-                        <p class="acc-location"><i class="fa-solid fa-location-dot"></i> San Jose, CA</p>
-                        <ul class="exp-bullets">
-                            <li>Invited as a student leader to join an involvement panel, speaking alongside peers about how to get plugged into campus life, find your community, and balance academics with everything else.</li>
-                            <li>Shared honest, practical advice on navigating Northeastern as an international student, drawing from personal experience across clubs, research, and ambassador work.</li>
-                        </ul>
-                        <div class="exp-tags" style="margin-top: 0.75rem;">
-                            <span class="exp-tag">Public Speaking</span>
-                            <span class="exp-tag">Student Leadership</span>
-                            <span class="exp-tag">Community</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="acc-item" data-sort="202600">
-                    <button class="acc-header">
-                        <div class="acc-summary">
-                            <span class="acc-role">Emcee &amp; Moderator</span>
-                            <span class="acc-org acc-org--speaking">🎙 Open Hours Panel · Northeastern University Silicon Valley</span>
-                        </div>
-                        <div class="acc-meta">
-                            <span class="acc-date">2026</span>
-                            <i class="fa-solid fa-chevron-down acc-icon"></i>
-                        </div>
-                    </button>
-                    <div class="acc-body">
-                        <p class="acc-location"><i class="fa-solid fa-location-dot"></i> San Jose, CA</p>
-                        <ul class="exp-bullets">
-                            <li>Moderated a cross-college panel discussion between students from two different colleges, keeping the conversation structured, inclusive, and genuinely engaging for the audience.</li>
-                            <li>Facilitated perspectives on what student life at Northeastern really looks like and how to build meaningful connections across a diverse, international campus.</li>
-                        </ul>
-                        <div class="exp-tags" style="margin-top: 0.75rem;">
-                            <span class="exp-tag">Emcee</span>
-                            <span class="exp-tag">Moderation</span>
-                            <span class="exp-tag">Public Speaking</span>
-                        </div>
-                    </div>
-                </div>
-
-            </div>
-
-            <!-- ══ PUBLICATIONS ══ -->
-            <div class="exp-panel" data-panel="publications">
-
-                <div class="pub-card">
-                    <div class="pub-card-top">
-                        <span class="pub-status pub-status--review">Accepted (Under Print)</span>
-                        <span class="pub-year">2026</span>
-                    </div>
-                    <h3 class="pub-title">AI-Generated Meta-Feedback in Student Learning and Collaboration</h3>
-                    <p class="pub-authors"><i class="fa-solid fa-users"></i> Aisha Abdur Rahim, Ruixi Lin, Dr. Akram Bayat</p>
-                    <p class="pub-venue"><i class="fa-solid fa-building-columns"></i> PETRA 2026 - PErvasive Technologies Related to Assistive Environments · Crete, Greece </p>
-                    <div class="pub-links">
-                        <a href="https://www.petrae.org/" target="_blank" rel="noopener" class="pub-link"><i class="fa-solid fa-file-lines"></i> Paper (forthcoming)</a>
-                    </div>
-                </div>
-
-                <div class="pub-card">
-                    <div class="pub-card-top">
-                        <span class="pub-status pub-status--published">Published</span>
-                        <span class="pub-year">2022</span>
-                    </div>
-                    <h3 class="pub-title">Battling the Rise of Procrastination with the Implementation of Agile Methodology</h3>
-                    <p class="pub-authors"><i class="fa-solid fa-users"></i> Aisha Abdur Rahim, Chinnu Mary George</p>
-                    <p class="pub-venue"><i class="fa-solid fa-building-columns"></i> ICMECE 2022 - International Conference · Barcelona, Spain (Virtually Presented) </p>
-                    <div class="pub-links">
-                        <a href="https://drive.google.com/file/d/1TDbjuFMooR0LdyR4FxPzT7XPwz3bXaEo/view" class="pub-link"><i class="fa-solid fa-file-pdf"></i> View Paper</a>
-                    </div>
-                </div>
-
-            </div>
-
-            <!-- ══ HACKATHONS ══ -->
-            <div class="exp-panel" data-panel="hackathons">
-
-                <!-- Northeastern — From Prototype to Product (Mar 2026) -->
-                <div class="pub-card">
-                    <div class="pub-card-top">
-                        <span class="pub-status hack-status">From Prototype to Product</span>
-                        <span class="pub-year">Mar 2026</span>
-                    </div>
-                    <h3 class="pub-title">Are You There?</h3>
-                    <p class="pub-authors"><i class="fa-solid fa-laptop-code"></i> Northeastern University Hackathon</p>
-                    <p class="pub-venue"><i class="fa-solid fa-location-dot"></i> San Jose, CA · In-person</p>
-                    <p class="hack-desc">Built a mobile app that helps you stay connected to your loved ones tracking their wellbeing and whereabouts without requiring direct location access, solving a real privacy-first safety problem our team identified during the hackathon.</p>
-                    <div class="card-tech-row">
-                        <span class="card-tech-item"><i class="fa-solid fa-arrow-pointer"></i> Cursor</span>
-                        <span class="card-tech-item"><i class="fa-solid fa-robot"></i> Claude Code</span>
-                        <span class="card-tech-item"><i class="fa-brands fa-apple"></i> iOS</span>
-                    </div>
-                    <div class="pub-links">
-                        <span class="hack-team"><i class="fa-solid fa-users"></i> Team · 5 members</span>
-                        <a href="https://www.linkedin.com/posts/aisha-abdur-rahim_hackathon-ai-innovation-ugcPost-7445591152428285954-6sTt/?utm_source=share&utm_medium=member_desktop&rcm=ACoAACsvnc0BVy8uKGV3uG6F2t2IOCWqNNAvK38" class="pub-link"><i class="fa-brands fa-linkedin"></i> LinkedIn Post</a>
-                    </div>
-                </div>
-
-                <!-- AI Valley — Build What You Love (Feb 2026) -->
-                <div class="pub-card">
-                    <div class="pub-card-top">
-                        <span class="pub-status hack-status">Build What You Love · AI Valley</span>
-                        <span class="pub-year">Feb 2026</span>
-                    </div>
-                    <h3 class="pub-title">Cysterhood — PCOS Education Assistant</h3>
-                    <p class="pub-authors"><i class="fa-solid fa-laptop-code"></i> AI Valley Hackathon</p>
-                    <p class="pub-venue"><i class="fa-solid fa-location-dot"></i> San Francisco, CA · In-person</p>
-                    <p class="hack-desc">Built a RAG-powered PCOS education assistant a judgment-free space where people can ask questions and get verified, research-backed answers. Features a read-aloud mode for accessibility and source links so users can always go deeper.</p>
-                    <div class="card-tech-row">
-                        <span class="card-tech-item"><i class="fa-solid fa-brain"></i> MiniMax API</span>
-                        <span class="card-tech-item"><i class="fa-solid fa-database"></i> Chroma (RAG)</span>
-                        <span class="card-tech-item"><i class="fa-solid fa-code"></i> Replit</span>
-                        <span class="card-tech-item"><i class="fa-solid fa-volume-high"></i> Text-to-Speech</span>
-                    </div>
-                    <div class="pub-links">
-                        <span class="hack-team"><i class="fa-solid fa-users"></i> Team · 4 members</span>
-                        <a href="https://www.linkedin.com/posts/aisha-abdur-rahim_aivalley-womenintech-youterusmatters-ugcPost-7428584418182647809-yLtJ/" target="_blank" rel="noopener" class="pub-link"><i class="fa-brands fa-linkedin"></i> LinkedIn Post</a>
-                    </div>
-                </div>
-
-                <!-- Salesforce TDX 2025 (Mar 2025) -->
-                <div class="pub-card">
-                    <div class="pub-card-top">
-                        <span class="pub-status hack-status">Salesforce TDX</span>
-                        <span class="pub-year">Mar 2025</span>
-                    </div>
-                    <h3 class="pub-title">AI Expense Management Agent</h3>
-                    <p class="pub-authors"><i class="fa-solid fa-laptop-code"></i> Salesforce TDX Hackathon</p>
-                    <p class="pub-venue"><i class="fa-solid fa-location-dot"></i> San Francisco, CA · In-person</p>
-                    <p class="hack-desc">Built an AI agent that ingests expense data from PDFs and other documents and automatically generates reimbursement requests eliminating the manual overhead that made expense reporting a pain point our team kept running into.</p>
-                    <div class="card-tech-row">
-                        <span class="card-tech-item"><i class="fa-solid fa-cloud"></i> Salesforce Agentforce</span>
-                    </div>
-                    <div class="pub-links">
-                        <span class="hack-team"><i class="fa-solid fa-users"></i> Team · 5 members</span>
-                        <a href="https://www.linkedin.com/posts/aisha-abdur-rahim_nuexperientialbreak2025-nubeyondtheclassroom-ugcPost-7303317034254163968-oD9e/?utm_source=share&utm_medium=member_desktop&rcm=ACoAACsvnc0BVy8uKGV3uG6F2t2IOCWqNNAvK38" class="pub-link"><i class="fa-brands fa-linkedin"></i> LinkedIn Post</a>
-                    </div>
-                </div>
-
-            </div>
-
-            <!-- ══ AWARDS ══ -->
-            <div class="exp-panel" data-panel="awards">
-
-                <div class="pub-card">
-                    <div class="pub-card-top">
-                        <span class="pub-status award-badge">✦ Academic Excellence</span>
-                        <span class="pub-year">2026</span>
-                    </div>
-                    <h3 class="pub-title">Laurel &amp; Scroll Honor 100</h3>
-                    <p class="pub-authors"><i class="fa-solid fa-university"></i> Northeastern University Silicon Valley</p>
-                    <p class="pub-venue"><i class="fa-solid fa-medal"></i> Inducted into the Laurel & Scroll Honor Society in recognition of exceptional academic performance and student achievement one of the university's most prestigious academic distinctions.</p>
-                    <div class="pub-links">
-                        <span class="hack-team"><i class="fa-solid fa-user"></i> Individual</span>
-                        <a href="https://www.linkedin.com/posts/northeastern-silicon-valley_as-the-spring-semester-draws-to-a-close-activity-7452427019537113089-5UA-" target="_blank" rel="noopener" class="pub-link"><i class="fa-brands fa-linkedin"></i> LinkedIn Post</a>
-                    </div>
-                </div>
-
-                <div class="pub-card">
-                    <div class="pub-card-top">
-                        <span class="pub-status award-badge">✦ Student Recognition</span>
-                        <span class="pub-year">2026</span>
-                    </div>
-                    <h3 class="pub-title">Outstanding Student Network Award</h3>
-                    <p class="pub-authors"><i class="fa-solid fa-university"></i> Northeastern University Silicon Valley</p>
-                    <p class="pub-venue"><i class="fa-solid fa-medal"></i> Recognized for outstanding contributions to the student community flown to the Boston campus to receive the award in person.</p>
-                    <div class="pub-links">
-                        <span class="hack-team"><i class="fa-solid fa-user"></i> Individual</span>
-                        <a href="https://www.linkedin.com/posts/northeastern-silicon-valley_as-the-spring-semester-draws-to-a-close-activity-7452427019537113089-5UA-" target="_blank" rel="noopener" class="pub-link"><i class="fa-brands fa-linkedin"></i> LinkedIn Post</a>
-                    </div>
-                </div>
-
-                <div class="pub-card">
-                    <div class="pub-card-top">
-                        <span class="pub-status award-badge">✦ Community &amp; Inclusion</span>
-                        <span class="pub-year">2026</span>
-                    </div>
-                    <h3 class="pub-title">Global Champion Award</h3>
-                    <p class="pub-authors"><i class="fa-solid fa-university"></i> Northeastern University Silicon Valley</p>
-                    <p class="pub-venue"><i class="fa-solid fa-medal"></i> Recognizes a student who has built belonging and inclusion on campus through cross-cultural and intercultural activities a direct reflection of the community built through Huskies Beyond Borders.</p>
-                    <div class="pub-links">
-                        <span class="hack-team"><i class="fa-solid fa-user"></i> Individual</span>
-                        <a href="https://www.linkedin.com/posts/northeastern-silicon-valley_as-the-spring-semester-draws-to-a-close-activity-7452427019537113089-5UA-" target="_blank" rel="noopener" class="pub-link"><i class="fa-brands fa-linkedin"></i> LinkedIn Post</a>
-                    </div>
-                </div>
-
-                <div class="pub-card">
-                    <div class="pub-card-top">
-                        <span class="pub-status award-badge">✦ Leadership</span>
-                        <span class="pub-year">2026</span>
-                    </div>
-                    <h3 class="pub-title">Silicon Valley Leadership Legacy Award</h3>
-                    <p class="pub-authors"><i class="fa-solid fa-university"></i> Northeastern University Silicon Valley</p>
-                    <p class="pub-venue"><i class="fa-solid fa-medal"></i> Awarded each year to a select group of graduating students to recognize their lasting contributions to the campus community over the full duration of their time at Northeastern.</p>
-                    <div class="pub-links">
-                        <span class="hack-team"><i class="fa-solid fa-user"></i> Individual</span>
-                        <a href="https://www.linkedin.com/posts/northeastern-silicon-valley_as-the-spring-semester-draws-to-a-close-activity-7452427019537113089-5UA-" target="_blank" rel="noopener" class="pub-link"><i class="fa-brands fa-linkedin"></i> LinkedIn Post</a>
-                    </div>
-                </div>
-
-                <div class="pub-card">
-                    <div class="pub-card-top">
-                        <span class="pub-status award-badge">✦ Research · 3rd Place</span>
-                        <span class="pub-year">Spring 2026</span>
-                    </div>
-                    <h3 class="pub-title">Explainable PCOS Diagnosis from Ultrasound Images</h3>
-                    <p class="pub-authors"><i class="fa-solid fa-university"></i> Northeastern University Silicon Valley · Student Research &amp; Innovation Showcase</p>
-                    <p class="pub-venue"><i class="fa-solid fa-medal"></i> Built AI models for PCOS diagnosis that prioritize explainability over raw accuracy focusing on what the model actually learns from ultrasound images and whether its decisions are clinically meaningful, not just statistically high.</p>
-                    <div class="pub-links">
-                        <span class="hack-team"><i class="fa-solid fa-users"></i> Team · 4 members</span>
-                        <a href="https://www.linkedin.com/posts/yue-chen-1113a8382_machinelearning-healthcareai-explainableai-ugcPost-7453299290707374080-AGEA/" target="_blank" rel="noopener" class="pub-link"><i class="fa-brands fa-linkedin"></i> LinkedIn Post</a>
-                    </div>
-                </div>
-
-                <div class="pub-card">
-                    <div class="pub-card-top">
-                        <span class="pub-status award-badge">✦ Discovery Award</span>
-                        <span class="pub-year">Spring 2025</span>
-                    </div>
-                    <h3 class="pub-title">BloomDaily - Medication Adherence App</h3>
-                    <p class="pub-authors"><i class="fa-solid fa-university"></i> Northeastern University Silicon Valley · Student Research &amp; Innovation Showcase</p>
-                    <p class="pub-venue"><i class="fa-solid fa-medal"></i> Designed a gamified medication adherence app prototype where long-term medication users grow a virtual plant by staying consistent transforming daily healthcare routines into something genuinely rewarding and hard to quit.</p>
-                    <div class="pub-links">
-                        <span class="hack-team"><i class="fa-solid fa-users"></i> Team · 5 members</span>
-                        <a href="https://lnkd.in/evckdZUn" target="_blank" rel="noopener" class="pub-link"><i class="fa-brands fa-figma"></i> View Prototype</a>
-                        <a href="https://www.linkedin.com/posts/yi-zoe-zhang-800765187_innovativedesign-applicationconcept-gamification-activity-7321603943749337089-oXjj?utm_source=share&utm_medium=member_desktop&rcm=ACoAACsvnc0BVy8uKGV3uG6F2t2IOCWqNNAvK38" target="_blank" rel="noopener" class="pub-link"><i class="fa-brands fa-linkedin"></i> LinkedIn Post</a>
-                    </div>
-                </div>
-
-            </div>
-
-        </section>
-
-        <!-- ═══════════════════════════════ BEYOND THE CODE ═══════════════════════════════ -->
-        <section id="beyond">
-            <div class="section-header">
-                <h2 class="section-heading">Beyond the Code</h2>
-                <p class="section-subheading">The human behind the commits 🌿</p>
-            </div>
-            <div class="beyond-grid">
-
-                <div class="beyond-card">
-                    <div class="beyond-icon">📚</div>
-                    <h3 class="beyond-title">Avid Reader</h3>
-                    <p class="beyond-desc">I am on a mission to read <strong>100 books this year</strong>. I read everything but absolute favorite genres: Thrillers that keep you up past midnight and Romances that completely rewire your worldview. Always in the middle of something, always looking for the next recommendation.</p>
-                    <p class="beyond-cta">Have a suggestion? Drop it in my inbox 👇</p>
-                </div>
-
-                <div class="beyond-card">
-                    <div class="beyond-icon">🌸</div>
-                    <h3 class="beyond-title">DIY & Crafts</h3>
-                    <p class="beyond-desc">When I am not building in code, I am building with hands like paper flowers, clay art or bead work. There's something about making something physical by myself that makes me so happy </p>
-                </div>
-
-                <div class="beyond-card">
-                    <div class="beyond-icon">🌍</div>
-                    <h3 class="beyond-title">Language Learner </h3>
-                    <p class="beyond-desc">I can decently speak about <strong>four languages</strong> (all thanks to my mother) and am currently learning <strong>my fifth</strong>. Oddly enought, Language learning and software engineering have more in common than most people think: both are about finding the right syntax to make yourself understood.</p>
-                </div>
-
-            </div>
-        </section>
-
-        <!-- ═══════════════════════════════ CONTACT ═══════════════════════════════ -->
-        <section id="contact">
-            <div class="section-header">
-                <h2 class="section-heading">Let's Connect</h2>
-                <p class="section-subheading">Always up for a good conversation about tech, books, or your next big idea 💬</p>
-            </div>
-            <div class="contact-container">
-                <div class="contact-card">
-                    <img src="Images/contact_mail.gif" class="contact-gif" alt="Contact">
-                    <div class="contact-text">
-                        <p class="contact-body">
-                            I'm actively looking for full-time roles as Full-Stack or Mobile Engineer, if you're hiring or know someone who is, I'd love to be on your radar. 
-                        </p>
-                        <p class="contact-body" style="margin-top: 0.75rem;">
-                            And honestly? Even if you're not hiring; a coffee chat, a book recommendation debate, a conversation about AI, or just saying hi is more than enough reason. Good conversations don't need a reason 🙂
-                        </p>
-                        <div class="contact-links">
-                            <a href="https://github.com/aishaar" target="_blank" class="contact-link github">
-                                <i class="fa-brands fa-github"></i>
-                                <span>GitHub</span>
-                            </a>
-                            <a href="mailto:aishaar283@gmail.com" class="contact-link email">
-                                <i class="fa-solid fa-envelope"></i>
-                                <span>Email Me</span>
-                            </a>
-                            <a href="https://www.linkedin.com/in/aisha-abdur-rahim/" target="_blank" class="contact-link linkedin">
-                                <i class="fa-brands fa-linkedin"></i>
-                                <span>LinkedIn</span>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <footer>
-            <div class="footer-content">
-                <p class="footer-brand">© Made with curiosity by AAR</p>
-                <p class="footer-note">Always learning · Always building</p>
-                <p class="footer-updated">Last updated: July 2026</p>
-            </div>
-        </footer>
-
-    </main>
-
-    <script>
-        // ── Theme Toggle ──────────────────────────────────────────────
-        const themeToggle = document.getElementById('themeToggle');
-        const themeIcon   = document.getElementById('themeIcon');
-        const html        = document.documentElement;
-
-        const savedTheme = localStorage.getItem('theme') || 'light';
-        html.setAttribute('data-theme', savedTheme);
-        setThemeIcon(savedTheme);
-
-        themeToggle.addEventListener('click', () => {
-            const next = html.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
-            html.setAttribute('data-theme', next);
-            localStorage.setItem('theme', next);
-            setThemeIcon(next);
-        });
-
-        function setThemeIcon(theme) {
-            themeIcon.className = theme === 'light' ? 'fa-solid fa-moon' : 'fa-solid fa-sun';
-        }
-
-        // ── Mobile Menu ───────────────────────────────────────────────
-        const hamburger  = document.getElementById('hamburger');
-        const mobileMenu = document.getElementById('mobileMenu');
-
-        hamburger.addEventListener('click', () => mobileMenu.classList.toggle('open'));
-        function closeMobile() { mobileMenu.classList.remove('open'); }
-
-        // ── Project Slider ────────────────────────────────────────────
-        const track   = document.getElementById('sliderTrack');
-        const prevBtn = document.getElementById('prevBtn');
-        const nextBtn = document.getElementById('nextBtn');
-        const dots    = document.querySelectorAll('.dot');
-        const total   = document.querySelectorAll('.project-card').length;
-        let current   = 0;
-
-        function goTo(index) {
-            current = Math.max(0, Math.min(index, total - 1));
-            track.style.transform = `translateX(-${current * 100}%)`;
-            dots.forEach((d, i) => d.classList.toggle('active', i === current));
-            prevBtn.disabled = current === 0;
-            nextBtn.disabled = current === total - 1;
-        }
-
-        prevBtn.addEventListener('click', () => goTo(current - 1));
-        nextBtn.addEventListener('click', () => goTo(current + 1));
-        dots.forEach(dot => dot.addEventListener('click', () => goTo(+dot.dataset.index)));
-
-        // Swipe support
-        let touchStartX = 0;
-        track.addEventListener('touchstart', e => { touchStartX = e.touches[0].clientX; }, { passive: true });
-        track.addEventListener('touchend', e => {
-            const diff = touchStartX - e.changedTouches[0].clientX;
-            if (Math.abs(diff) > 50) goTo(diff > 0 ? current + 1 : current - 1);
-        });
-
-        // Keyboard navigation
-        document.addEventListener('keydown', e => {
-            if (e.key === 'ArrowLeft')  goTo(current - 1);
-            if (e.key === 'ArrowRight') goTo(current + 1);
-        });
-
-        goTo(0);
-
-        // ── Skills Filter ─────────────────────────────────────────
-        const filterBtns  = document.querySelectorAll('.filter-btn');
-        const skillItems  = document.querySelectorAll('.skills-items-grid .tech-item');
-
-        filterBtns.forEach(btn => {
-            btn.addEventListener('click', () => {
-                filterBtns.forEach(b => b.classList.remove('active'));
-                btn.classList.add('active');
-                const filter = btn.dataset.filter;
-                skillItems.forEach(item => {
-                    const cats = item.dataset.cat.split(' ');
-                    const show = filter === 'all' || cats.includes(filter);
-                    item.classList.toggle('hidden', !show);
-                });
-            });
-        });
-
-        // ── Experience Tabs ───────────────────────────────────────────
-        document.querySelectorAll('.exp-tab-btn').forEach(btn => {
-            btn.addEventListener('click', () => {
-                document.querySelectorAll('.exp-tab-btn').forEach(b => b.classList.remove('active'));
-                document.querySelectorAll('.exp-panel').forEach(p => p.classList.remove('active'));
-                btn.classList.add('active');
-                document.querySelector(`.exp-panel[data-panel="${btn.dataset.tab}"]`).classList.add('active');
-            });
-        });
-
-        // ── Experience Accordion (event delegation — works for clones too) ──
-        document.getElementById('experience').addEventListener('click', e => {
-            const header = e.target.closest('.acc-header');
-            if (!header) return;
-            const item   = header.closest('.acc-item');
-            const panel  = item.closest('.exp-panel');
-            const isOpen = item.classList.contains('open');
-            panel.querySelectorAll('.acc-item').forEach(i => i.classList.remove('open'));
-            if (!isOpen) item.classList.add('open');
-        });
-
-
-        // ── Active nav on scroll ──────────────────────────────────────
-        const sections  = document.querySelectorAll('section[id]');
-        const navAnchors = document.querySelectorAll('.nav-links a');
-
-        window.addEventListener('scroll', () => {
-            let active = '';
-            sections.forEach(sec => {
-                if (window.scrollY >= sec.offsetTop - 120) active = sec.id;
-            });
-            navAnchors.forEach(a => {
-                a.classList.toggle('active', a.getAttribute('href') === `#${active}`);
-            });
-        });
-    </script>
+          </div>
+        </div>
+        <p class="research__earlier">Earlier: an anti-procrastination web app and paper, presented at ICMECE 2022. <a href="https://drive.google.com/file/d/1TDbjuFMooR0LdyR4FxPzT7XPwz3bXaEo/view" target="_blank" rel="noopener">Read the paper</a></p>
+      </div>
+    </section>
+
+    <!-- ================= EXPERIENCE ================= -->
+    <section class="screen section" id="experience">
+      <div class="wrap">
+        <p class="kicker">EXPERIENCE</p>
+        <h2>Where I've worked and taught.</h2>
+        <div class="timeline">
+          <div class="entry">
+            <div class="entry__date">JAN to APR 2026</div>
+            <div class="entry__body"><h3>Research Assistant, SP²ARK Scholar</h3><div class="entry__org">Northeastern University</div><p>Designed and built the AEGIS backend in Python, FastAPI and LangGraph, and wrote the paper as first author.</p></div>
+          </div>
+          <div class="entry">
+            <div class="entry__date">SEP to DEC 2025</div>
+            <div class="entry__body"><h3>Graduate Teaching Assistant, Algorithms</h3><div class="entry__org">Northeastern University</div><p>Supported 50 students: graded, wrote assignments and rubrics, and ran weekly mock technical interviews.</p></div>
+          </div>
+          <div class="entry">
+            <div class="entry__date">APR to SEP 2023</div>
+            <div class="entry__body"><h3>Software Engineer, Android</h3><div class="entry__org">SkyIT Services, remote</div><p>First on the team to ship the app to Google Play. Crashes fell 25% (manager-verified). My onboarding guide was adopted by 7+ teammates.</p></div>
+          </div>
+          <div class="entry">
+            <div class="entry__date">SEP 2019 to APR 2021</div>
+            <div class="entry__body"><h3>Student Learning Assistant</h3><div class="entry__org">Middlesex University Dubai</div><p>Selected twice to support 25 to 30 students per course in programming and data, including online teaching during COVID.</p></div>
+          </div>
+          <div class="entry">
+            <div class="entry__date">EDUCATION</div>
+            <div class="entry__body"><h3>M.S. Computer Science, Northeastern, 4.0 GPA</h3><p>B.S. (Hons) Information Technology, Middlesex University Dubai, First Class Honours.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= COMMUNITY ================= -->
+    <section class="screen section" id="community">
+      <div class="wrap">
+        <div class="head-row">
+          <div>
+            <p class="kicker">COMMUNITY AND COMMUNICATION</p>
+            <h2>The people side of engineering.</h2>
+          </div>
+          <p class="lead">Teaching, hosting, speaking and organizing. This is the work I do alongside the code, and the part I want to do more of.</p>
+        </div>
+        <div class="cards">
+          <div class="community-card"><div class="community-card__role">Student Ambassador</div><div class="community-card__when">Northeastern University, Jun 2025 to Apr 2026</div><p>Planned 5 campus events for 440+ attendees. Ran two solo: a 40-person Spirit Day and an 80-person Ramadan event on a 1.5-week timeline.</p></div>
+          <div class="community-card"><div class="community-card__role">Founder and President, Huskies Beyond Borders</div><div class="community-card__when">Jan 2025 to May 2026</div><p>Founded a campus organization for cultural belonging. Co-produced a professional networking game for Black History Month and ran a campus-wide Easter scavenger hunt.</p></div>
+          <div class="community-card"><div class="community-card__role">Co-Leader, NU Algorithmic Interactive Gaming Club</div><div class="community-card__when">Sep 2025 to May 2026, selected by faculty</div><p>Hosted a vibe-coding workshop on turning algorithms into playable games with Claude Code, and redesigned the club website.</p></div>
+          <div class="community-card"><div class="community-card__role">Co-Leader, Innovation Consulting Group</div><div class="community-card__when">Jan 2026 to May 2026</div><p>Co-organized a 100+ person in-person AI hackathon on campus.</p></div>
+          <div class="community-card"><div class="community-card__role">LeetCode Mentor, HuskyCode</div><div class="community-card__when">Fall 2025 to present</div><p>Weekly one-on-one mentoring and mock interviews, plus two group sessions on sliding window and linked lists for 10 to 15+ students.</p></div>
+          <div class="community-card"><div class="community-card__role">Student Journalist, TechCrunch Disrupt 2025</div><div class="community-card__when">Moscone Center, San Francisco</div><p>Spent three days interviewing AI startups and co-wrote an article on what they are building. <a href="https://siliconvalley.northeastern.edu/techcrunch-disrupt-2025-aisha-abdur-rahim-shares-her-experience/" target="_blank" rel="noopener">Read the article</a></p></div>
+          <div class="community-card"><div class="community-card__role">Panelist, Student Involvement Panel</div><div class="community-card__when">Northeastern University, 2026</div><p>Shared practical advice on finding community and balancing academics as an international student.</p></div>
+          <div class="community-card"><div class="community-card__role">Emcee and Moderator, Open Hours Panel</div><div class="community-card__when">Northeastern University, 2026</div><p>Moderated a cross-college panel between students from two colleges on student life and building connections.</p></div>
+        </div>
+
+        <p class="kicker subhead">RECOGNITION</p>
+        <div class="awards">
+          <div class="award"><strong>Laurel &amp; Scroll Honor 100</strong><span>Northeastern University, Khoury College of Computer Sciences, 2026</span></div>
+          <div class="award"><strong>Outstanding Student Network Award</strong><span>Northeastern University, Khoury College of Computer Sciences, 2026</span></div>
+          <div class="award"><strong>Global Champion Award</strong><span>Northeastern University, Khoury College of Computer Sciences, 2026</span></div>
+          <div class="award"><strong>Silicon Valley Leadership Legacy Award</strong><span>Northeastern University, Khoury College of Computer Sciences, 2026</span></div>
+          <div class="award"><strong>3rd Place, Student Research Showcase</strong><span>Explainable PCOS diagnosis from ultrasound images, Spring 2026</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SKILLS ================= -->
+    <section class="screen section" id="skills">
+      <div class="wrap">
+        <div class="head-row">
+          <div>
+            <p class="kicker">SKILLS</p>
+            <h2>What I work with.</h2>
+          </div>
+          <p class="lead">Hover or tap a tile to see my level and where I have used it.</p>
+        </div>
+        <div class="level-title">ADVANCED</div>
+        <div class="skill-row" id="skillsAdvanced"></div>
+        <div class="level-title">WORKING KNOWLEDGE</div>
+        <div class="skill-row" id="skillsWorking"></div>
+        <div class="level-title">BEGINNER</div>
+        <div class="skill-row" id="skillsBeginner"></div>
+      </div>
+    </section>
+
+    <!-- ================= BEYOND THE CODE ================= -->
+    <section class="screen section" id="beyond">
+      <div class="wrap">
+        <p class="kicker">BEYOND THE CODE</p>
+        <h2>The human behind the commits.</h2>
+        <div class="life-grid">
+          <div class="life"><div class="life__bar" style="background:#e6c068"></div><div class="life__body"><h3>A 100-book goal</h3><p>Thrillers that keep me up past midnight and romances that rewire my worldview. Recommendations are always welcome, so send me one.</p></div></div>
+          <div class="life"><div class="life__bar" style="background:#e08a6a"></div><div class="life__body"><h3>Four languages, learning a fifth</h3><p>I speak four languages decently, thanks to my mother. Language learning and software have a lot in common: both are about finding the right syntax to be understood.</p></div></div>
+          <div class="life"><div class="life__bar" style="background:#7fc4a2"></div><div class="life__body"><h3>Made by hand</h3><p>Paper flowers, clay art and beadwork. Making something physical is how I reset.</p></div></div>
+          <div class="life"><div class="life__bar" style="background:#b9a1ff"></div><div class="life__body"><h3>Strategically avoiding manholes</h3><p>I genuinely never step on them. So I built Street Survivor, an endless runner set in San Francisco where dodging them is the whole game.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section class="screen section" id="contact">
+      <div class="wrap">
+        <div class="contact-block">
+          <h2>Hiring? Let's talk.</h2>
+          <p>I'm looking for entry-level software and AI engineering roles. Bay Area first, open across the US. Happy to chat about community and developer education too.</p>
+          <div class="contact-block__links">
+            <a class="btn btn--dark" href="mailto:aishaar283@gmail.com">aishaar283@gmail.com</a>
+            <a class="btn btn--dark" href="mailto:aishaar283@gmail.com?subject=Resume%20request&body=Hi%20Aisha%2C%0A%0AI%27d%20like%20to%20request%20your%20resume.%0A%0ARole%3A%0ACompany%3A%0A">Request resume</a>
+            <a class="btn btn--dark" href="https://www.linkedin.com/in/aisha-abdur-rahim/" target="_blank" rel="noopener">LinkedIn</a>
+            <a class="btn btn--dark" href="https://github.com/aishaar" target="_blank" rel="noopener">GitHub</a>
+          </div>
+        </div>
+
+        <!-- Easter egg -->
+        <div class="retro">
+          <div class="retro__bar"><span>psst.exe</span><span>x</span></div>
+          <div class="retro__body">C:\FUN&gt; street_survivor.exe<br>You found the easter egg. I also built an endless runner where the only enemy is a manhole.<br><a href="https://github.com/aishaar/street-survivor" target="_blank" rel="noopener">Play on GitHub</a></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p class="footer-brand">&copy; Made with curiosity by AAR</p>
+      <p class="footer-note">Always learning &middot; Always building</p>
+      <p class="footer-updated">Last updated: December 2026</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
