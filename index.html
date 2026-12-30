@@ -43,7 +43,7 @@
         <a href="#experience">Experience</a>
         <a href="#community">Community</a>
         <a href="#skills">Skills</a>
-        <a href="#beyond">Beyond the code</a>
+        <a href="#beyond">Human</a>
         <a href="#contact">Contact</a>
       </nav>
     </div>
@@ -67,8 +67,8 @@
             </div>
           </div>
           <div class="profile-card">
-            <!-- Add your photo as Images/aisha-photo.jpg. Until it exists, the illustrated avatar shows. -->
-            <img class="profile-card__photo" src="Images/aisha-photo.jpg" onerror="this.onerror=null;this.src='Images/profile-me.jpg'" alt="Portrait of Aisha Abdur Rahim">
+            <!-- Add your photo as Images/aisha-photo.png. Until it exists, the illustrated avatar shows. -->
+            <img class="profile-card__photo" src="Images/aisha-photo.png" onerror="this.onerror=null;this.src='Images/profile-me.jpg'" alt="Portrait of Aisha Abdur Rahim">
             <div class="profile-card__name">Aisha Abdur Rahim</div>
             <div class="profile-card__meta"><b>Class:</b> Software Engineer (Full-Stack, AI)</div>
             <div class="profile-card__meta"><b>Level:</b> M.S., 4.0 GPA</div>
@@ -305,12 +305,7 @@
           </div>
           <p class="lead">Hover or tap a tile to see my level and where I have used it.</p>
         </div>
-        <div class="level-title">ADVANCED</div>
-        <div class="skill-row" id="skillsAdvanced"></div>
-        <div class="level-title">WORKING KNOWLEDGE</div>
-        <div class="skill-row" id="skillsWorking"></div>
-        <div class="level-title">BEGINNER</div>
-        <div class="skill-row" id="skillsBeginner"></div>
+        <div class="skill-row" id="skillsAll"></div>
       </div>
     </section>
 
@@ -318,13 +313,24 @@
     <section class="screen section" id="beyond">
       <div class="wrap">
         <p class="kicker">BEYOND THE CODE</p>
-        <h2>The human behind the commits.</h2>
-        <div class="life-grid">
-          <div class="life"><div class="life__bar" style="background:#e6c068"></div><div class="life__body"><h3>A 100-book goal</h3><p>Thrillers that keep me up past midnight and romances that rewire my worldview. Recommendations are always welcome, so send me one.</p></div></div>
-          <div class="life"><div class="life__bar" style="background:#e08a6a"></div><div class="life__body"><h3>Four languages, learning a fifth</h3><p>I speak four languages decently, thanks to my mother. Language learning and software have a lot in common: both are about finding the right syntax to be understood.</p></div></div>
-          <div class="life"><div class="life__bar" style="background:#7fc4a2"></div><div class="life__body"><h3>Made by hand</h3><p>Paper flowers, clay art and beadwork. Making something physical is how I reset.</p></div></div>
-          <div class="life"><div class="life__bar" style="background:#b9a1ff"></div><div class="life__body"><h3>Strategically avoiding manholes</h3><p>I genuinely never step on them. So I built Street Survivor, an endless runner set in San Francisco where dodging them is the whole game.</p></div></div>
+        <div class="bt__grid">
+          <div class="bt__left">
+            <button class="bt__cap" id="btCap" type="button" aria-label="I am not a robot. Click to replay."><span class="bt__box"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10.5 8 15.5 17 5" fill="none" stroke="#16241d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="bt__capText">I’m not a robot<small id="btCapMsg">Checking...</small></span></button>
+            <h2>The AI is only in my name, I promise.</h2>
+            <p class="bt__sub">Too many hobbies, not enough hours. When I’m not building, I’m usually mid-thriller, mid-craft or mid-game.</p>
+          </div>
+          <div class="bt__chat" id="btChat">
+            <div class="bt__bub bt__bub--me">Hi :) What should we talk about?</div>
+            <div class="bt__reply" id="btReply" aria-live="polite"></div>
+            <div class="bt__pick" role="group" aria-label="Topics">
+              <button type="button" data-k="books" aria-pressed="false">Books</button>
+              <button type="button" data-k="lang" aria-pressed="false">Languages</button>
+              <button type="button" data-k="craft" aria-pressed="false">Crafts</button>
+              <button type="button" data-k="game" aria-pressed="false">Gaming</button>
+            </div>
+          </div>
         </div>
+        <p class="bt__end">Want to talk about anything that isn’t tech? I’m in. <a class="bt__hi" href="mailto:aishaar283@gmail.com?subject=Hi%20Aisha">Say hi</a> <span class="bt__note">(I reply to everyone)</span></p>
       </div>
     </section>
 

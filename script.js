@@ -99,7 +99,7 @@ const PAPERS = [
   }
 ];
 
-/* ---------- Skills (level = advanced | working | beginner) ----------
+/* ---------- Skills (level = advanced | intermediate | working | beginner) ----------
    img: a file in /Images. Leave img empty to show letters instead. */
 const SKILLS = [
   { level: 'advanced', name: 'Python', img: 'python.svg', used: 'AEGIS, the Meta-Feedback backend, PawStructured, and ML coursework. Using it since 2021.' },
@@ -110,31 +110,35 @@ const SKILLS = [
   { level: 'advanced', name: 'Node.js', img: 'node.svg', used: 'Undergraduate web projects, including the capstone backend.' },
   { level: 'advanced', name: 'Express', img: 'express.svg', used: 'Undergraduate web projects with Node.js and MongoDB.' },
   { level: 'advanced', name: 'Android', img: 'android-studio.svg', used: 'SkyIT (Jetpack Compose, XML layouts, MVVM) and the Recipe8 app.' },
-  { level: 'advanced', name: 'OpenAI API', img: 'openai.svg', used: 'AEGIS and the Meta-Feedback system.' },
-  { level: 'advanced', name: 'Gemini API', img: 'gemini.svg', used: 'PawStructured and Recipe8.' },
   { level: 'advanced', name: 'Git and GitHub', img: 'git.svg', used: 'Every project I have built.' },
+  { level: 'advanced', name: 'SQL', img: 'sql.svg', used: 'The database course, an IT ticket system, and MyReccBox.' },
+  { level: 'advanced', name: 'FastAPI', img: 'fastapi.svg', used: 'The AEGIS backend.' },
+  { level: 'advanced', name: 'MongoDB', img: 'mongo.svg', used: 'The capstone anti-procrastination website.' },
+  { level: 'advanced', name: 'Firebase', img: 'firebase.svg', used: 'The backend for the Recipe8 Android app.' },
+  { level: 'advanced', name: 'Claude Code', img: 'claudecode.svg', used: 'MyReccBox, PawStructured and the vibe-coding workshop I hosted.' },
 
-  { level: 'working', name: 'TypeScript', img: 'typescript.svg', used: 'MyReccBox, the Next.js frontend.' },
-  { level: 'working', name: 'SQL', img: 'sql.svg', used: 'The database course, an IT ticket system, and MyReccBox.' },
-  { level: 'working', name: 'React', img: 'react.svg', used: 'An IT ticket system and the database course.' },
-  { level: 'working', name: 'Next.js', img: 'nextjs.svg', used: 'MyReccBox, built solo with the App Router.' },
-  { level: 'working', name: 'FastAPI', img: 'fastapi.svg', used: 'The AEGIS backend.' },
-  { level: 'working', name: 'LangGraph', img: '', letters: 'LG', used: 'The AEGIS agent graph.' },
-  { level: 'working', name: 'RAG with Chroma', img: '', letters: 'Ch', used: 'Cysterhood, a PCOS education assistant.' },
-  { level: 'working', name: 'PostgreSQL', img: 'postgresql.svg', used: 'MyReccBox, on Supabase.' },
-  { level: 'working', name: 'Supabase', img: '', letters: 'Su', used: 'MyReccBox. Learned it during the hackathon.' },
-  { level: 'working', name: 'MongoDB', img: 'mongo.svg', used: 'The capstone anti-procrastination website.' },
-  { level: 'working', name: 'Firebase', img: 'firebase.svg', used: 'The backend for the Recipe8 Android app.' },
-  { level: 'working', name: 'Google Cloud', img: 'googlecloud.svg', used: 'The backend of an IT ticket system.' },
+  { level: 'intermediate', name: 'OpenAI API', img: 'openai.svg', used: 'AEGIS and the Meta-Feedback system.' },
+  { level: 'intermediate', name: 'Gemini API', img: 'gemini.svg', used: 'PawStructured and Recipe8.' },
+  { level: 'intermediate', name: 'TypeScript', img: 'typescript.svg', used: 'MyReccBox, the Next.js frontend.' },
+  { level: 'intermediate', name: 'React', img: 'react.svg', used: 'An IT ticket system and the database course.' },
+  { level: 'intermediate', name: 'Next.js', img: 'nextjs.svg', used: 'MyReccBox, built solo with the App Router.' },
+  { level: 'intermediate', name: 'LangGraph', img: 'langgraph.svg', letters: 'LG', used: 'The AEGIS agent graph.' },
+  { level: 'intermediate', name: 'RAG with Chroma', img: 'rag.svg', letters: 'Ch', used: 'Cysterhood, a PCOS education assistant.' },
+  { level: 'intermediate', name: 'PostgreSQL', img: 'postgresql.svg', used: 'MyReccBox, on Supabase.' },
+  { level: 'intermediate', name: 'Supabase', img: 'supabase.svg', letters: 'Su', used: 'MyReccBox. Learned it during the hackathon.' },
+  { level: 'intermediate', name: 'Google Cloud', img: 'googlecloud.svg', used: 'The backend of an IT ticket system.' },
+  { level: 'intermediate', name: 'Cursor', img: 'cursor.svg', used: 'Part of my everyday build workflow.' },
+  { level: 'intermediate', name: 'CI/CD', img: 'githubactions.svg', used: 'GitHub Actions for a class project.' },
+
   { level: 'working', name: 'Docker', img: 'docker.svg', used: 'Used in class to run an ML project.' },
-  { level: 'working', name: 'Claude Code', img: 'claudecode.svg', used: 'MyReccBox, PawStructured and the vibe-coding workshop I hosted.' },
-  { level: 'working', name: 'Cursor', img: 'cursor.svg', used: 'Part of my everyday build workflow.' },
+  { level: 'working', name: 'Kubernetes', img: 'kubernetes.svg', letters: 'K8s', used: '' },
+  { level: 'working', name: 'C++', img: 'c-plus.svg', letters: 'C++', used: '' },
 
   { level: 'beginner', name: 'AWS', img: 'aws.svg', used: 'Used AWS Kiro while building MyReccBox.' },
-  { level: 'beginner', name: 'GitHub Actions', img: 'githubactions.svg', used: 'Set up CI for a class project.' }
+  { level: 'beginner', name: 'Go', img: 'go.svg', letters: 'Go', used: 'One small project.' }
 ];
 
-const LEVEL_LABEL = { advanced: 'Advanced', working: 'Working knowledge', beginner: 'Beginner' };
+const LEVEL_LABEL = { advanced: 'Advanced', intermediate: 'Intermediate', working: 'Working knowledge', beginner: 'Beginner' };
 
 /* ---------- Helpers ---------- */
 function el(tag, className, text) {
@@ -273,27 +277,25 @@ initShelf('research', PAPERS, 'aegis');
 })();
 
 /* ---------- Skills: render tiles with hover tooltips ---------- */
-const rows = {
-  advanced: document.getElementById('skillsAdvanced'),
-  working: document.getElementById('skillsWorking'),
-  beginner: document.getElementById('skillsBeginner')
-};
+const skillsBox = document.getElementById('skillsAll');
 
-SKILLS.forEach((s, i) => {
+SKILLS.forEach((s) => {
   const btn = el('button', 'skill');
   btn.type = 'button';
-  btn.style.animationDelay = '-' + ((i * 0.7) % 4.6).toFixed(1) + 's';
-  btn.setAttribute('aria-label', s.name + ', ' + LEVEL_LABEL[s.level] + '. ' + s.used);
+  btn.setAttribute('aria-label', s.name + ', ' + LEVEL_LABEL[s.level] + (s.used ? '. ' + s.used : ''));
 
   const icon = el('span', 'skill__icon');
+  const letters = () => el('span', 'skill__letters', s.letters || s.name.slice(0, 2));
   if (s.img) {
     const img = document.createElement('img');
     img.src = 'Images/' + s.img;
     img.alt = '';
     img.loading = 'lazy';
+    // If the logo file is not in /Images yet, show letters instead of a broken image
+    img.addEventListener('error', () => icon.replaceChildren(letters()));
     icon.appendChild(img);
   } else {
-    icon.appendChild(el('span', 'skill__letters', s.letters || s.name.slice(0, 2)));
+    icon.appendChild(letters());
   }
 
   const tip = el('span', 'skill__tip');
@@ -315,8 +317,67 @@ SKILLS.forEach((s, i) => {
   btn.addEventListener('mouseenter', place);
   btn.addEventListener('focus', place);
 
-  rows[s.level].appendChild(btn);
+  skillsBox.appendChild(btn);
 });
+
+/* ---------- Beyond the code: robot check + chat with a typing delay ---------- */
+(function () {
+  const section = document.getElementById('beyond');
+  if (!section) return;
+
+  // 1. "I'm not a robot" ticks itself when the section scrolls into view. Click to replay.
+  const cap = document.getElementById('btCap');
+  const capMsg = document.getElementById('btCapMsg');
+  let capTimer;
+  function verify() {
+    clearTimeout(capTimer);
+    cap.classList.remove('is-verified');
+    capMsg.textContent = 'Checking...';
+    capTimer = setTimeout(() => {
+      cap.classList.add('is-verified');
+      capMsg.textContent = 'Verified human. Hi!';
+    }, 900);
+  }
+  cap.addEventListener('click', verify);
+  if ('IntersectionObserver' in window) {
+    const once = new IntersectionObserver((entries) => {
+      if (entries.some((e) => e.isIntersecting)) { verify(); once.disconnect(); }
+    }, { threshold: 0.4 });
+    once.observe(section);
+  } else {
+    verify();
+  }
+
+  // 2. Chat: tap a topic, see a typing indicator for 3 seconds, then the answer.
+  const TYPING_MS = 3000;
+  const TOPICS = {
+    books: { label: 'Books', text: 'I’m chasing a 100-book goal, and I’m currently at 95. My favorites are mind-bending thrillers, heartbreaking sad books, or literally anything. If you have recommendations, send them my way!' },
+    lang:  { label: 'Languages', text: 'I speak four languages (thanks to my mama) and I’m currently learning my fifth. I’m on a mission to learn to talk to both computers and humans. Oh, and birds and animals too hehe!' },
+    craft: { label: 'Crafts', text: 'Paper flowers or clay art, I find utter satisfaction in making something myself (thanks to my baba). The joy doubles when I can give it to my family and friends.' },
+    game:  { label: 'Gaming', text: 'I’m slowly getting my toes into gaming. I blame my friends and the internet. Best influence, honestly.' }
+  };
+  const reply = document.getElementById('btReply');
+  const pills = Array.from(document.querySelectorAll('#btChat .bt__pick button'));
+  let chatTimer;
+
+  function show(key) {
+    clearTimeout(chatTimer);
+    const t = TOPICS[key];
+    pills.forEach((p) => p.setAttribute('aria-pressed', String(p.dataset.k === key)));
+
+    const you = el('div', 'bt__bub bt__bub--you bt__bub--in', t.label);
+    const typing = el('div', 'bt__bub bt__bub--me bt__typing bt__bub--in');
+    typing.setAttribute('role', 'status');
+    typing.setAttribute('aria-label', 'Aisha is typing');
+    for (let i = 0; i < 3; i++) typing.appendChild(el('span', 'bt__dot'));
+    reply.replaceChildren(you, typing);
+
+    chatTimer = setTimeout(() => {
+      reply.replaceChildren(you, el('div', 'bt__bub bt__bub--me bt__bub--in', t.text));
+    }, TYPING_MS);
+  }
+  pills.forEach((p) => p.addEventListener('click', () => show(p.dataset.k)));
+})();
 
 /* ---------- Highlight the current section in the nav ---------- */
 const navLinks = Array.from(document.querySelectorAll('.nav a[href^="#"]'));
