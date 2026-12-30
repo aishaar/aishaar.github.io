@@ -223,6 +223,55 @@ function initShelf(shelfId, books, defaultId) {
 initShelf('build', BOOKS, 'pron');
 initShelf('research', PAPERS, 'aegis');
 
+/* ---------- Experience path: open and close cards (one open at a time) ---------- */
+(function () {
+  const path = document.getElementById('xpPath');
+  if (!path) return;
+  const stops = Array.from(path.querySelectorAll('.xp__stop'));
+
+  function layout() {
+    // On desktop the open card gets a wider column so its text stays short.
+    const anyOpen = stops.some((s) => s.classList.contains('is-open'));
+    path.style.setProperty('--cols', stops.map((s) => (s.classList.contains('is-open') ? '2.4fr' : '1fr')).join(' '));
+    if (!anyOpen) path.style.removeProperty('--cols');
+  }
+
+  function setOpen(stop, open) {
+    stop.classList.toggle('is-open', open);
+    stop.querySelector('.xp__head').setAttribute('aria-expanded', String(open));
+    const panel = stop.querySelector('.xp__panel');
+    if (open) panel.removeAttribute('inert'); else panel.setAttribute('inert', '');
+  }
+
+  stops.forEach((stop) => {
+    stop.querySelector('.xp__head').addEventListener('click', () => {
+      const willOpen = !stop.classList.contains('is-open');
+      stops.forEach((s) => setOpen(s, false));
+      if (willOpen) setOpen(stop, true);
+      layout();
+    });
+  });
+  layout();
+})();
+
+/* ---------- Community: open and close rows (one open at a time) ---------- */
+(function () {
+  const rows = Array.from(document.querySelectorAll('.cm__row'));
+  function setOpen(row, open) {
+    row.classList.toggle('is-open', open);
+    row.querySelector('.cm__head').setAttribute('aria-expanded', String(open));
+    const more = row.querySelector('.cm__more');
+    if (open) more.removeAttribute('inert'); else more.setAttribute('inert', '');
+  }
+  rows.forEach((row) => {
+    row.querySelector('.cm__head').addEventListener('click', () => {
+      const willOpen = !row.classList.contains('is-open');
+      rows.forEach((r) => setOpen(r, false));
+      if (willOpen) setOpen(row, true);
+    });
+  });
+})();
+
 /* ---------- Skills: render tiles with hover tooltips ---------- */
 const rows = {
   advanced: document.getElementById('skillsAdvanced'),
