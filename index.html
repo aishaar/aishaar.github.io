@@ -36,7 +36,7 @@
   <header class="site-header">
     <div class="wrap">
       <a class="brand" href="#top" aria-label="Aisha Abdur Rahim, back to top">AAR</a>
-      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="nav">Menu</button>
+      <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="nav">Menu</button>
       <nav class="nav" id="nav" aria-label="Main">
         <a href="#projects">Projects</a>
         <a href="#research">Research</a>
@@ -63,7 +63,7 @@
             <p class="hero__lede">If you want AI in your org, look no further. I ship products people use, publish research on learning with AI, and love bringing people together around technology.</p>
             <div class="hero__actions">
               <a class="btn btn--gold" href="#projects">See my work</a>
-              <a class="btn" href="mailto:aishaar283@gmail.com?subject=Resume%20request&body=Hi%20Aisha%2C%0A%0AI%27d%20like%20to%20request%20your%20resume.%0A%0ARole%3A%0ACompany%3A%0A">Request my resume</a>
+              <a class="btn" href="#ctForm" data-resume>Request my resume</a>
             </div>
           </div>
           <div class="profile-card">
@@ -337,21 +337,42 @@
     <!-- ================= CONTACT ================= -->
     <section class="screen section" id="contact">
       <div class="wrap">
-        <div class="contact-block">
-          <h2>Hiring? Let's talk.</h2>
-          <p>I'm looking for entry-level software and AI engineering roles. Bay Area first, open across the US. Happy to chat about community and developer education too.</p>
-          <div class="contact-block__links">
-            <a class="btn btn--dark" href="mailto:aishaar283@gmail.com">aishaar283@gmail.com</a>
-            <a class="btn btn--dark" href="mailto:aishaar283@gmail.com?subject=Resume%20request&body=Hi%20Aisha%2C%0A%0AI%27d%20like%20to%20request%20your%20resume.%0A%0ARole%3A%0ACompany%3A%0A">Request resume</a>
-            <a class="btn btn--dark" href="https://www.linkedin.com/in/aisha-abdur-rahim/" target="_blank" rel="noopener">LinkedIn</a>
-            <a class="btn btn--dark" href="https://github.com/aishaar" target="_blank" rel="noopener">GitHub</a>
+        <div class="ct__grid">
+          <div class="contact-block ct__intro">
+            <h2>Contact</h2>
+            <p>I’m looking for full-time software and AI engineering roles, and I’m open to collaborations and research. Whatever brought you here, the form is the fastest way to reach me :) I reply fast too.</p>
+            <div class="ct__tags"><span>Full-time roles</span><span>Collaborations</span><span>Research</span></div>
+            <div class="contact-block__links">
+              <a class="btn btn--dark" href="https://github.com/aishaar" target="_blank" rel="noopener">GitHub</a>
+              <a class="btn btn--dark" href="https://www.linkedin.com/in/aisha-abdur-rahim/" target="_blank" rel="noopener">LinkedIn</a>
+              <a class="btn btn--dark" href="https://scholar.google.com/citations?user=QsKPcdkAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>
+              <a class="btn btn--dark" href="https://leetcode.com/u/aishaar/" target="_blank" rel="noopener">LeetCode</a>
+              <a class="btn btn--outline-dark" id="ctResume" href="#ctForm" data-resume>Request resume</a>
+            </div>
+            <p class="ct__mail">Prefer email? <a href="mailto:aishaar283@gmail.com">Email me</a></p>
           </div>
-        </div>
 
-        <!-- Easter egg -->
-        <div class="retro">
-          <div class="retro__bar"><span>psst.exe</span><span>x</span></div>
-          <div class="retro__body">C:\FUN&gt; street_survivor.exe<br>You found the easter egg. I also built an endless runner where the only enemy is a manhole.<br><a href="https://github.com/aishaar/street-survivor" target="_blank" rel="noopener">Play on GitHub</a></div>
+          <form class="ct__form" id="ctForm" action="https://api.web3forms.com/submit" method="POST">
+            <h3>Send me a note</h3>
+            <input type="hidden" name="access_key" value="b6a0aa7b-76ad-4de2-a945-a8aa80df5356">
+            <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" style="display:none">
+            <div class="ct__row">
+              <div class="ct__field"><label for="ctName">Your name <span class="ct__req" aria-hidden="true">*</span></label><input id="ctName" name="name" type="text" required autocomplete="name"></div>
+              <div class="ct__field"><label for="ctEmail">Your email <span class="ct__req" aria-hidden="true">*</span></label><input id="ctEmail" name="email" type="email" required autocomplete="email"></div>
+            </div>
+            <div class="ct__field"><label for="ctTopic">What’s this about? <span class="ct__req" aria-hidden="true">*</span></label>
+              <select id="ctTopic" name="topic" required>
+                <option value="" disabled selected>Pick one</option>
+                <option>Full-time role</option>
+                <option>Collaboration</option>
+                <option>Research opportunity</option>
+                <option>Resume request</option>
+                <option>Just saying hi</option>
+              </select>
+            </div>
+            <div class="ct__field"><label for="ctMsg">Message <span class="ct__req" aria-hidden="true">*</span></label><textarea id="ctMsg" name="message" rows="3" required placeholder="Pick a topic above, then tell me what’s on your mind."></textarea></div>
+            <div class="ct__actions"><button class="btn btn--dark ct__send" id="ctSend" type="submit">Send it</button><span class="ct__status" id="ctStatus" role="status" aria-live="polite"></span></div>
+          </form>
         </div>
       </div>
     </section>

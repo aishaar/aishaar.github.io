@@ -451,6 +451,31 @@ p { margin: 0; }
 .contact-block h2 { font-size: 3.4rem; line-height: 1.05; }
 .contact-block p { margin: .8rem 0 1.5rem; font-size: 1.2rem; max-width: 42rem; }
 .contact-block__links { display: flex; flex-wrap: wrap; gap: 1rem; }
+/* Contact: message block + form */
+.ct__grid { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: 2.4rem; align-items: stretch; }
+.ct__intro { padding: 2rem 2.2rem; }
+.ct__intro h2 { font-size: 2.8rem; line-height: 1.05; }
+.ct__intro p { margin: .8rem 0 1rem; font-size: 1.1rem; max-width: none; }
+.ct__tags { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: 1.2rem; }
+.ct__tags span { border: 1.5px solid var(--ink); border-radius: 999px; padding: .15rem .8rem; font-family: var(--ui); font-weight: 700; font-size: .8rem; }
+.contact-block .ct__mail { margin: 1.1rem 0 0; font-size: 1rem; }
+.ct__mail a { border-bottom: 2px solid var(--ink); font-weight: 600; }
+.ct__form { background: var(--cream-soft); color: var(--ink); border: .2rem solid var(--cream); box-shadow: .5rem .5rem 0 var(--gold); padding: 1.5rem 1.7rem 1.4rem; display: flex; flex-direction: column; gap: .8rem; }
+.ct__form h3 { font-size: 1.5rem; font-weight: 800; line-height: 1.1; }
+.ct__row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .8rem; }
+.ct__field { display: flex; flex-direction: column; gap: .25rem; min-width: 0; }
+.ct__form label { font-family: var(--ui); font-weight: 700; font-size: .72rem; letter-spacing: .08em; text-transform: uppercase; }
+.ct__req { color: #b4543a; font-size: 1rem; font-weight: 800; line-height: 1; margin-left: .1rem; }
+.ct__form input[type="text"], .ct__form input[type="email"], .ct__form select, .ct__form textarea { font: inherit; font-size: 1rem; color: var(--ink); background: #fff; border: 2px solid var(--ink); border-radius: .3rem; padding: .5rem .65rem; width: 100%; }
+.ct__form textarea { resize: vertical; min-height: 4.6rem; }
+.ct__form input:focus-visible, .ct__form select:focus-visible, .ct__form textarea:focus-visible { outline: 3px solid var(--gold); outline-offset: 1px; }
+.ct__actions { display: flex; flex-wrap: wrap; align-items: center; gap: .8rem 1rem; }
+.ct__send[disabled] { opacity: .65; cursor: progress; }
+.ct__status { font-size: .95rem; font-weight: 600; }
+.ct__status.is-ok { color: #2f7a5a; }
+.ct__status.is-err { color: #b4543a; }
+.ct__status a { border-bottom: 1px solid currentColor; }
+
 
 .retro { margin-top: 2.6rem; max-width: 33rem; background: #c0c0c0; border: 3px outset #e8e8e8; font-family: var(--mono); color: #000; font-size: .95rem; }
 .retro__bar { background: #000080; color: #fff; padding: 5px 10px; font-weight: 700; font-size: .9rem; display: flex; justify-content: space-between; }
@@ -467,6 +492,9 @@ p { margin: 0; }
   .stats { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 
+@media (max-width: 900px) {
+  .ct__grid { grid-template-columns: 1fr; gap: 1.6rem; }
+}
 @media (max-width: 900px) {
   .bt__grid { grid-template-columns: 1fr; gap: 1.6rem; }
   .bt__reply { min-height: 8.5rem; }
@@ -511,6 +539,12 @@ p { margin: 0; }
   .shelf__books { height: 18rem; }
 }
 
+@media (max-width: 640px) {
+  .ct__row { grid-template-columns: 1fr; }
+  .ct__intro { padding: 1.4rem; }
+  .ct__intro h2 { font-size: 2.2rem; }
+  .ct__form { padding: 1.2rem; }
+}
 @media (max-width: 640px) {
   /* 7 books must fit a phone width */
   .shelf__books { gap: .35rem; }

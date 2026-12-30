@@ -379,6 +379,93 @@ SKILLS.forEach((s) => {
   pills.forEach((p) => p.addEventListener('click', () => show(p.dataset.k)));
 })();
 
+/* ---------- Contact form: sends through Web3Forms, no email app needed ---------- */
+(function () {
+  const form = document.getElementById('ctForm');
+  if (!form) return;
+  const sendBtn = document.getElementById('ctSend');
+  const status = document.getElementById('ctStatus');
+  const topic = document.getElementById('ctTopic');
+  const msg = document.getElementById('ctMsg');
+  const EMAIL = 'aishaar283@gmail.com';
+
+  // The faint hint inside the message box changes with the topic, to nudge people to add details.
+  const DEFAULT_HINT = 'Pick a topic above, then tell me what’s on your mind.';
+  const HINTS = {
+    'Full-time role': 'Which role is it, and at which company? A link or a few details is plenty.',
+    'Collaboration': 'What would you like to build or work on together? A rough idea is plenty.',
+    'Research opportunity': 'What’s the research about, and how could we work together? A link helps.',
+    'Resume request': 'Which role or company is it for? (Optional, but it helps.)',
+    'Just saying hi': 'Say anything! Books, languages, crafts, games, or whatever is on your mind.'
+  };
+  function setHint() { msg.placeholder = HINTS[topic.value] || DEFAULT_HINT; }
+  topic.addEventListener('change', setHint);
+  setHint();
+
+  function say(text, cls) {
+    status.className = 'ct__status' + (cls ? ' ' + cls : '');
+    status.replaceChildren(document.createTextNode(text));
+  }
+
+  // Every "Request resume" button (hero and Contact) jumps to the form with the topic and message ready to go
+  document.querySelectorAll('[data-resume]').forEach((btn) => {
+    btn.addEventListener('click', (e) => {
+      e.preventDefault();
+      topic.value = 'Resume request';
+      setHint();
+      if (!msg.value.trim()) msg.value = 'Hi Aisha, could I get your resume?';
+      form.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      document.getElementById('ctName').focus({ preventScroll: true });
+    });
+  });
+
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const data = Object.fromEntries(new FormData(form).entries());
+    // Every field is required. Spaces alone do not count as an answer.
+    const empty = ['name', 'email', 'topic', 'message'].find((k) => !(data[k] || '').trim());
+    if (empty) {
+      say('Please fill in every field.', 'is-err');
+      const target = { name: 'ctName', email: 'ctEmail', topic: 'ctTopic', message: 'ctMsg' }[empty];
+      document.getElementById(target).focus();
+      return;
+    }
+    if (data.botcheck) { form.reset(); say('Thanks! Your note is on its way.', 'is-ok'); return; } // bots fill the hidden box
+    delete data.botcheck;
+    data.subject = 'Portfolio message: ' + data.topic;
+    data.from_name = 'Portfolio contact form';
+
+    sendBtn.disabled = true;
+    sendBtn.textContent = 'Sending...';
+    say('');
+    try {
+      const res = await fetch('https://api.web3forms.com/submit', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+        body: JSON.stringify(data)
+      });
+      const out = await res.json().catch(() => ({}));
+      if (res.ok && out.success) {
+        form.reset();
+        setHint();
+        say('Got it. Thanks for reaching out, I’ll reply soon :)', 'is-ok');
+      } else {
+        throw new Error(out.message || 'Request failed');
+      }
+    } catch (err) {
+      status.className = 'ct__status is-err';
+      status.replaceChildren(document.createTextNode('That did not go through. Please try again later or just '));
+      const a = document.createElement('a');
+      a.href = 'mailto:' + EMAIL;
+      a.textContent = 'email me';
+      status.append(a, document.createTextNode('.'));
+    } finally {
+      sendBtn.disabled = false;
+      sendBtn.textContent = 'Send it';
+    }
+  });
+})();
+
 /* ---------- Highlight the current section in the nav ---------- */
 const navLinks = Array.from(document.querySelectorAll('.nav a[href^="#"]'));
 const sectionMap = new Map();
@@ -388,13 +475,15 @@ navLinks.forEach((a) => {
 });
 
 if ('IntersectionObserver' in window) {
+  const topSection = document.getElementById('top'); // the hero has no nav link, so clear the highlight there
   const io = new IntersectionObserver((entries) => {
     entries.forEach((entry) => {
-      if (entry.isIntersecting) {
-        navLinks.forEach((a) => a.classList.remove('is-current'));
-        sectionMap.get(entry.target).classList.add('is-current');
-      }
+      if (!entry.isIntersecting) return;
+      navLinks.forEach((a) => a.classList.remove('is-current'));
+      const link = sectionMap.get(entry.target);
+      if (link) link.classList.add('is-current');
     });
   }, { rootMargin: '-45% 0px -50% 0px' });
   sectionMap.forEach((_, section) => io.observe(section));
+  if (topSection) io.observe(topSection);
 }
