@@ -68,7 +68,7 @@
           </div>
           <div class="profile-card">
             <!-- Add your photo as Images/aisha-photo.jpg. Until it exists, the illustrated avatar shows. -->
-            <img class="profile-card__photo" src="Images/aisha-photo.png" onerror="this.onerror=null;this.src='Images/profile-me.jpg'" alt="Portrait of Aisha Abdur Rahim">
+            <img class="profile-card__photo" src="Images/aisha-photo.jpg" onerror="this.onerror=null;this.src='Images/profile-me.jpg'" alt="Portrait of Aisha Abdur Rahim">
             <div class="profile-card__name">Aisha Abdur Rahim</div>
             <div class="profile-card__meta"><b>Class:</b> Software Engineer (Full-Stack, AI)</div>
             <div class="profile-card__meta"><b>Level:</b> M.S., 4.0 GPA</div>
@@ -87,65 +87,61 @@
       </div>
     </section>
 
-    <!-- ================= PROJECTS ================= -->
+    <!-- ================= PROJECTS (build shelf) ================= -->
     <section class="screen section" id="projects">
       <div class="wrap">
-        <p class="kicker">THE SHELF</p>
+        <p class="kicker">EVIDENCE OF WORK</p>
         <h2>Hover a book. See what I built.</h2>
-        <div class="shelf">
+        <div class="shelf" data-shelf="build">
           <div class="shelf__books-wrap">
-            <div class="shelf__books" id="spines" role="group" aria-label="Projects"></div>
+            <div class="shelf__books" role="group" aria-label="Projects"></div>
             <div class="shelf__plank"></div>
             <div class="shelf__base"></div>
           </div>
 
-          <!-- Default content is AEGIS; script.js swaps it on hover, focus or tap -->
-          <article class="book-card" id="bookCard" aria-live="polite">
-            <div class="book-card__tag" id="bcTag">MULTI-AGENT RESEARCH SYSTEM, IEEE AIBTHINGS 2026</div>
-            <h3 id="bcTitle">AEGIS</h3>
+          <!-- script.js fills this card and swaps it on hover, focus or tap -->
+          <article class="book-card" aria-live="polite">
+            <div class="book-card__tag"></div>
+            <h3></h3>
             <div class="book-card__label">PROBLEM</div>
-            <div class="book-card__text" id="bcProblem">Students lean on AI answers and stop doing the reasoning themselves.</div>
-            <div class="book-card__label">WHAT I BUILT</div>
-            <div class="book-card__text" id="bcBuilt">A Python and FastAPI backend with LangGraph and the OpenAI API: five components over one shared session state, routing on engagement instead of turn counts.</div>
-            <div class="book-card__label">RESULT</div>
-            <div class="book-card__text" id="bcResult">First author at IEEE AIBThings 2026. The system separated three simulated learner profiles on every metric.</div>
-            <div class="chips" id="bcStack"></div>
-            <div class="book-card__links">
-              <a class="btn btn--dark" id="bcLink1" href="https://ieeexplore.ieee.org/document/11771352" target="_blank" rel="noopener">Read the paper</a>
-              <a class="btn btn--dark" id="bcLink2" href="aegis.html">Case study</a>
-            </div>
+            <div class="book-card__text js-problem"></div>
+            <div class="book-card__label js-built-label">WHAT I BUILT</div>
+            <div class="book-card__text js-built"></div>
+            <div class="book-card__label js-result-label">RESULT</div>
+            <div class="book-card__text js-result"></div>
+            <div class="chips"></div>
+            <div class="book-card__links"></div>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- ================= RESEARCH ================= -->
+    <!-- ================= RESEARCH (research shelf) ================= -->
     <section class="screen research" id="research">
       <div class="wrap">
         <p class="kicker">RESEARCH</p>
-        <h2>When AI helps too much.</h2>
-        <p class="pullquote">"UI friction creates space for thought, but cannot support the thought itself."</p>
-        <p class="pullquote-source">From the AEGIS findings</p>
-        <div class="papers">
-          <div class="paper">
-            <div class="paper__venue">IEEE AIBTHINGS 2026, FIRST AUTHOR</div>
-            <h3>AEGIS: Adaptive Multi-Agent Scaffolding to Mitigate Over-Reliance in Human-AI Learning</h3>
-            <p>A multi-agent system that detects passive acceptance of AI answers and steps in with scaffolded questions.</p>
-            <div class="paper__links">
-              <a class="btn btn--dark" href="https://ieeexplore.ieee.org/document/11771352" target="_blank" rel="noopener">Read on IEEE Xplore</a>
-              <a class="btn btn--outline-dark" href="aegis.html">Case study</a>
-            </div>
+        <h2>Hover a book. See what I published.</h2>
+        <div class="shelf" data-shelf="research">
+          <div class="shelf__books-wrap">
+            <div class="shelf__books" role="group" aria-label="Research papers"></div>
+            <div class="shelf__plank"></div>
+            <div class="shelf__base"></div>
           </div>
-          <div class="paper">
-            <div class="paper__venue">PETRA 2026, FIRST AUTHOR</div>
-            <h3>AI-Generated Meta-Feedback in Student Learning and Collaboration</h3>
-            <p>An IRB-approved study with 38 students on AI feedback that guides how to think through algorithm problems.</p>
-            <div class="paper__links">
-              <a class="btn btn--dark" href="https://link.springer.com/chapter/10.1007/978-3-032-38039-5_34" target="_blank" rel="noopener">Read on Springer</a>
-            </div>
-          </div>
+
+          <!-- script.js fills this card and swaps it on hover, focus or tap -->
+          <article class="book-card" aria-live="polite">
+            <div class="book-card__tag"></div>
+            <h3></h3>
+            <div class="book-card__label">PROBLEM</div>
+            <div class="book-card__text js-problem"></div>
+            <div class="book-card__label js-built-label">WHAT I BUILT</div>
+            <div class="book-card__text js-built"></div>
+            <div class="book-card__label js-result-label">RESULT</div>
+            <div class="book-card__text js-result"></div>
+            <div class="chips"></div>
+            <div class="book-card__links"></div>
+          </article>
         </div>
-        <p class="research__earlier">Earlier: an anti-procrastination web app and paper, presented at ICMECE 2022. <a href="https://drive.google.com/file/d/1TDbjuFMooR0LdyR4FxPzT7XPwz3bXaEo/view" target="_blank" rel="noopener">Read the paper</a></p>
       </div>
     </section>
 

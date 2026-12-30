@@ -255,6 +255,7 @@ p { margin: 0; }
   cursor: pointer;
   transition: transform .25s ease;
 }
+.spine--draft { border: 2px dashed var(--gold); }
 .spine.is-active { transform: translateY(-1.6rem); outline: 3px solid var(--cream); }
 .shelf__plank { height: 1.4rem; background: var(--wood); border-radius: 4px; }
 .shelf__base { height: .9rem; background: var(--wood-dark); border-radius: 0 0 4px 4px; }
@@ -289,6 +290,11 @@ p { margin: 0; }
 .paper__links { display: flex; flex-wrap: wrap; gap: 1rem; }
 .research__earlier { margin-top: 1.4rem; font-size: 1.05rem; }
 .research__earlier a { border-bottom: 2px solid var(--ink); font-weight: 600; }
+
+/* Research shelf sits on the cream band, so the card and active outline flip to dark */
+.research .book-card { background: var(--cream-soft); border-color: var(--ink); box-shadow: .5rem .5rem 0 var(--ink); }
+.research .spine.is-active { outline-color: var(--ink); }
+.research .shelf { margin-top: 2.4rem; }
 
 /* ---------- Experience ---------- */
 .timeline { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 3rem; margin-top: 1.6rem; }
@@ -434,6 +440,9 @@ p { margin: 0; }
 }
 
 @media (max-width: 640px) {
+  /* 7 books must fit a phone width */
+  .shelf__books { gap: .35rem; }
+  .spine { min-width: 2.2rem; font-size: .95rem; padding: .8rem 0; }
   .stats, .cards, .awards, .life-grid { grid-template-columns: 1fr; }
   .contact-block { padding: 1.5rem; }
   .contact-block h2 { font-size: 2.4rem; }
